@@ -92,7 +92,7 @@ const MAP={
 'pydantic/pydantic-ai':'agente','BerriAI/litellm':'gateway','paperclipai/paperclip':'org','ctresb/leis':'lei',
 'CapSoftware/Cap':'rec','OpenWhispr/openwhispr':'mic','debpalash/VoiceStudio':'wave','WyattBlue/auto-editor':'cut','ggml-org/whisper.cpp':'transcr','m-bain/whisperX':'wordtime','SubtitleEdit/subtitleedit':'legenda','OpenCut-app/OpenCut':'editor','remotion-dev/remotion':'codevideo','obsproject/obs-studio':'live',
 'calcom/cal.diy':'agenda','chatwoot/chatwoot':'chat','AppFlowy-IO/AppFlowy':'notas','every-app/open-seo':'seo',
-'NationalSecurityAgency/ghidra':'decomp','frida/frida':'hook',
+'NationalSecurityAgency/ghidra':'decomp','frida/frida':'hook','morluto/rea':'mcp',
 'gitbrent/PptxGenJS':['pptxcode','JS'],'scanny/python-pptx':['pptxcode','Python'],'singerla/pptx-automizer':'tpl','ykuwai/ppt-mcp':'mcp',
 'presenton/presenton':['prompt2deck','IA'],'hugohe3/ppt-master':['conv','DOC','PPTX'],'icip-cas/PPTAgent':'tpl','Anionex/banana-slides':['prompt2deck','IMG'],'barun-saha/slide-deck-ai':['prompt2deck','JSON'],
 'marp-team/marp-cli':'deckmd','slidevjs/slidev':'interdeck','hakimel/reveal.js':'slideweb','quarto-dev/quarto-cli':'multi',

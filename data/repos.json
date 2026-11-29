@@ -1498,6 +1498,25 @@
     "texto": "Útil para testar aplicativo próprio, mas pede autorização e cuidado. Não é ferramenta de rotina contábil."
    },
    "url": "https://github.com/frida/frida"
+  },
+  {
+   "stars": 479600,
+   "pushed": "2026-11-29",
+   "license": "MIT",
+   "lang": "TypeScript",
+   "status": "pendente",
+   "added": "2026-11-28",
+   "repo": "morluto/rea",
+   "category": "auditoria",
+   "what": "Servidor MCP que conecta um assistente de IA a ferramentas de engenharia reversa, para analisar programas, aplicativos Electron e sites sem o código-fonte.",
+   "how": "Você registra o REA no seu agente de IA com um comando (npx rea-agents setup). O agente usa as ferramentas para inspecionar binários, JavaScript e .NET e devolve a explicação com as evidências. Para análise nativa ele usa Hopper, Ghidra, IDA ou Kuna já instalados. A análise roda localmente.",
+   "value": "Auditoria de TI com apoio de IA: pedir ao agente que explique o que um aplicativo faz, que dados ele manipula e quais bibliotecas usa, com a evidência junto, sem montar o ambiente do Ghidra à mão.",
+   "note": "Número de estrelas fora do comum: 480 mil estrelas e 117 mil forks, mais que o Ghidra (101 mil), para um projeto de 2026 cuja data de criação não consegui confirmar. Pode ser fenômeno viral ou inflação, então trate o número como não confiável. O projeto se vende com a ideia de entender um recurso de outro aplicativo e construir uma versão própria: copiar software proprietário é risco jurídico, e o próprio aviso do projeto proíbe isso. A ferramenta roda com as permissões da sua máquina e o setup altera a configuração do agente (faz backup antes). Instalar em ambiente corporativo exige aprovação da TI. Mantenedor individual.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Só avalie depois de conferir a origem do projeto e em máquina de teste. Encaixe estreito com contabilidade e risco de uso indevido."
+   },
+   "url": "https://github.com/morluto/rea"
   }
  ]
 }
