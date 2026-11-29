@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "categories": [
   {
    "id": "fiscal",
@@ -1517,6 +1517,82 @@
     "texto": "Só avalie depois de conferir a origem do projeto e em máquina de teste. Encaixe estreito com contabilidade e risco de uso indevido."
    },
    "url": "https://github.com/morluto/rea"
+  },
+  {
+   "stars": 0,
+   "pushed": "2026-11-12",
+   "license": "Apache-2.0",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-11-29",
+   "repo": "cvs-health/cua-agent-kit",
+   "category": "automacao",
+   "what": "Kit inicial da CVS Health para automatizar fluxos em sites e em aplicativos Windows: a IA descobre os passos uma vez e depois o fluxo roda como código, sem IA.",
+   "how": "Um agente de uso de computador da OpenAI executa o fluxo descrito em texto e grava capturas de tela, ações e rastros. Depois, uma habilidade do Codex transforma essas gravações em código Playwright (sites) ou pywinauto (Windows). A rotina passa a rodar sem modelo e sem chave de API, salvando evidências de cada execução.",
+   "value": "Automação interna de rotinas de tela sem API, como consultar um sistema, baixar um relatório ou lançar dados em tela legada. Código determinístico dá custo previsível, resultado repetível e rastreabilidade, que é o que controle interno e auditoria exigem.",
+   "note": "Maturidade quase zero: 0 estrelas, 11 commits e nenhum release, e o próprio texto o chama de kit inicial. A política de segurança diz que não há compromisso de manutenção para versões antigas. Na descoberta, o prompt (incluindo login e senha), as capturas de tela e o histórico de ações vão para o endpoint do modelo, e o arquivo de rastro pode guardar credenciais e cookies; a remoção de dados sensíveis é parcial, por conta do próprio projeto. Depende de chave da OpenAI e do Codex, que são pagos. A parte Windows exige uma máquina virtual com a sessão desbloqueada. Não traz execução híbrida pronta. O fato de uma empresa grande ter publicado não prova que o código seja maduro.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "A ideia é a certa para automação interna. Use como modelo de método e teste com um processo sem dado sensível antes de qualquer uso real."
+   },
+   "url": "https://github.com/cvs-health/cua-agent-kit"
+  },
+  {
+   "stars": 7000,
+   "pushed": "2026-11-29",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-11-29",
+   "repo": "CursorTouch/Windows-MCP",
+   "category": "automacao",
+   "what": "Servidor MCP que deixa um assistente de IA controlar o Windows: abrir aplicativos, clicar, digitar e ler o que está na tela.",
+   "how": "Roda no seu Windows 10 ou 11 e expõe ferramentas de teclado, mouse e leitura da interface. O assistente decide cada ação a cada passo, então a IA participa de todas as execuções. Instala com uvx e exige Python 3.14 ou superior.",
+   "value": "Tarefa de tela em sistema legado sem API, por exemplo um ERP de desktop ou planilha, quando o objetivo é resolver algo pontual com apoio do assistente.",
+   "note": "O próprio aviso de segurança do projeto diz que não há isolamento: ele age no Windows real, sem prévia, e muitas ações não podem ser desfeitas. A IA executa o que decidir, inclusive em tela com dado financeiro. Há telemetria (PostHog) que se desliga com ANONYMIZED_TELEMETRY=false. A alegação de mais de 2 milhões de usuários vem do próprio README e não pude verificar. Como a IA decide em cada execução, o resultado varia e a trilha de auditoria é fraca. Para rotina recorrente, prefira código determinístico. Em ambiente corporativo, exige aprovação da TI.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para tarefa pontual em máquina de teste. Não use como rotina de produção nem em tela com dado sensível."
+   },
+   "url": "https://github.com/CursorTouch/Windows-MCP"
+  },
+  {
+   "stars": 44000,
+   "pushed": "2026-11-25",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-11-29",
+   "repo": "langchain-ai/langgraph",
+   "category": "ia",
+   "what": "Framework para montar agentes de IA como fluxos com estado, que podem rodar por muito tempo, parar para aprovação humana e retomar de onde pararam.",
+   "how": "Você desenha o fluxo como um grafo de etapas com estado compartilhado. Ele guarda o ponto de execução, retoma após falhas e permite pausar para uma pessoa inspecionar ou alterar o estado antes de continuar. Há versão em JavaScript.",
+   "value": "Fluxos de revisão e aprovação com IA em que a decisão final é humana: conciliação com exceções, análise de contrato ou fechamento com etapas e pontos de controle explícitos, com registro de cada passo.",
+   "note": "É de baixo nível: exige programar o fluxo e mais esforço que o pydantic-ai, que já está no catálogo, para casos simples. O ecossistema empurra produtos pagos da mesma empresa (LangSmith para observabilidade e implantação); o código aberto funciona sem eles, mas a depuração é mais difícil. Use para fluxos longos com aprovação, não para uma chamada simples ao modelo.",
+   "parecer": {
+    "tipo": "sem ressalva",
+    "texto": "Primeira escolha quando o fluxo precisa de pausa para aprovação humana e retomada. Para agente simples, o pydantic-ai basta."
+   },
+   "url": "https://github.com/langchain-ai/langgraph"
+  },
+  {
+   "stars": 136,
+   "pushed": "2026-10-28",
+   "license": "MIT",
+   "lang": "TypeScript e Python",
+   "status": "pendente",
+   "added": "2026-11-29",
+   "repo": "microsoft/AutoGenesis",
+   "category": "automacao",
+   "what": "Framework de testes automatizados com IA, via MCP, para aplicativos de desktop (Windows e macOS) e de celular (iOS e Android).",
+   "how": "Um assistente de IA opera o aplicativo por servidores MCP (pywinauto no Windows, Appium no celular) e gera scripts de teste. Há uma extensão do VS Code para gravar e reexecutar testes no formato BDD (Behave).",
+   "value": "Testar sistemas internos de desktop, como o ERP ou aplicativos próprios, com roteiros repetíveis. Serve de evidência de teste em validações de controle e em mudanças de sistema.",
+   "note": "É ferramenta de teste de software, não de automação de processo de negócio. Tem apenas 136 estrelas, então confirme a maturidade antes de depender. Coleta telemetria (Application Insights) com opção de desligar, conforme o aviso de privacidade do projeto. O teste em celular usa a nuvem BrowserStack, que é paga. Pede ambiente de desenvolvimento (Python, Node e VS Code).",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil se houver time de testes de sistemas. Fora do centro da sua rotina contábil."
+   },
+   "url": "https://github.com/microsoft/AutoGenesis"
   }
  ]
 }

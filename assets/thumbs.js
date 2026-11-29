@@ -77,6 +77,9 @@ interdeck:h=>Win(24,14,214,118)+Ln(40,46,80,B,7)+[0,1,2].map(i=>Ln(40,62+i*14,V(
 multi:h=>R(24,38,70,76,{r:8,f:N,s:N})+T(59,82,'.qmd',{z:15,f:W,m:1,a:'middle'})+Ar(98,66,172,34,B)+Ar(98,76,172,76,B)+Ar(98,86,172,116,B)+[['HTML',L],['PPTX',M],['PDF',W]].map(([t,f],i)=>R(180,18+i*40,152,30,{r:8,f})+T(256,38+i*40,t,{z:13,a:'middle'})).join(''),
 decomp:h=>R(24,22,96,100,{r:8,f:N,s:N})+[0,1,2,3,4].map(i=>T(34,44+i*17,['4D 5A 90','E8 3F 01','8B 45 FC','C3 90 90','55 8B EC'][i],{z:11,m:1,f:i%2?C:'#BFD0F7'})).join('')+Ar(132,72,172,72,B)+Win(180,22,160,100)+Ln(196,52,50,B,6)+Ln(206,68,96,N,6)+Ln(206,84,70,C,6)+Ln(196,100,40,B,6),
 hook:h=>Win(24,18,150,112)+Ln(40,50,70,C,6)+Ln(40,66,100,N,6)+Ln(40,82,56,C,6)+Ci(110,98,13,W,B)+P('M110 85v-10',{s:B})+P('M180 60C206 40 232 40 250 60',{s:B,d:'5 4'})+R(250,32,90,60,{r:8,f:L})+T(295,66,'JS',{z:18,a:'middle',f:B})+Ar(250,98,196,98,B),
+graph:h=>Ci(60,76,18,L,B)+Ci(160,40,18,W)+Ci(160,112,18,W)+Ci(260,76,18,L,B)+Ar(78,70,142,46,B)+Ar(78,82,142,106,B)+Ar(178,46,242,70,B)+Ar(178,106,242,82,B)+P('M160 58v36',{s:C,d:'4 3'})+R(280,18,56,28,{r:8,f:N})+T(308,37,'ok?',{z:12,a:'middle',f:W,m:1}),
+learn:h=>R(22,24,72,60,{r:16,f:L,s:B})+Ci(46,54,5,B,B,0)+Ci(70,54,5,B,B,0)+Ar(100,54,134,54,B)+R(140,22,70,64,{r:8,f:W})+Ln(150,36,40,B,6)+Ln(150,50,52)+Ln(150,64,34,C)+Ar(216,54,246,54,B)+R(252,20,88,74,{r:8,f:N,s:N})+T(262,44,'def run():',{z:10,m:1,f:'#BFD0F7'})+T(268,62,'click()',{z:10,m:1,f:C})+T(268,78,'save()',{z:10,m:1,f:C})+T(60,112,'IA 1x',{z:12,a:'middle',f:B})+T(296,112,'código sempre',{z:12,a:'middle',f:N}),
+testrun:h=>Win(24,14,200,118)+[0,1,2].map(i=>Ck(48,48+i*26,13)+Ln(70,46+i*26,V(h,i,70,110),i==2?C:N,7)).join('')+Ar(236,72,262,72,B)+R(268,40,70,64,{r:8,f:L})+Ln(278,54,40,B,6)+Ln(278,70,50)+Ln(278,84,34,C),
 tts:h=>R(24,34,100,72,{r:10})+Ln(36,50,76)+Ln(36,64,56,C)+Ln(36,78,68)+Ar(138,70,176,70,B)+Array.from({length:12},(_,i)=>{const v=8+Math.abs(Math.sin(i*.8+V(h,1,0,3)))*46;return `<rect x="${190+i*12.5}" y="${70-v/2}" width="7" height="${v}" rx="3.5" fill="${i%3===1?C:B}"/>`}).join(''),
 prompt2deck:(lab)=>h=>R(24,22,100,44,{r:16})+Ln(38,38,64)+Ln(38,50,40,C)+R(24,82,50,22,{r:11,f:B,s:B})+T(49,97,lab||'IA',{z:12,f:W,a:'middle'})+P('M146 40l4 12 12 4-12 4-4 12-4-12-12-4 12-4z',{f:B,s:B,sw:1})+R(196,20,124,78,{r:6,f:L})+R(184,32,124,78,{r:6,f:M})+SL(172,44,124,84,1)
 };
@@ -92,7 +95,7 @@ const MAP={
 'pydantic/pydantic-ai':'agente','BerriAI/litellm':'gateway','paperclipai/paperclip':'org','ctresb/leis':'lei',
 'CapSoftware/Cap':'rec','OpenWhispr/openwhispr':'mic','debpalash/VoiceStudio':'wave','WyattBlue/auto-editor':'cut','ggml-org/whisper.cpp':'transcr','m-bain/whisperX':'wordtime','SubtitleEdit/subtitleedit':'legenda','OpenCut-app/OpenCut':'editor','remotion-dev/remotion':'codevideo','obsproject/obs-studio':'live',
 'calcom/cal.diy':'agenda','chatwoot/chatwoot':'chat','AppFlowy-IO/AppFlowy':'notas','every-app/open-seo':'seo',
-'NationalSecurityAgency/ghidra':'decomp','frida/frida':'hook','morluto/rea':'mcp',
+'NationalSecurityAgency/ghidra':'decomp','frida/frida':'hook','morluto/rea':'mcp','CursorTouch/Windows-MCP':'mcp','langchain-ai/langgraph':'graph','microsoft/AutoGenesis':'testrun','cvs-health/cua-agent-kit':'learn',
 'gitbrent/PptxGenJS':['pptxcode','JS'],'scanny/python-pptx':['pptxcode','Python'],'singerla/pptx-automizer':'tpl','ykuwai/ppt-mcp':'mcp',
 'presenton/presenton':['prompt2deck','IA'],'hugohe3/ppt-master':['conv','DOC','PPTX'],'icip-cas/PPTAgent':'tpl','Anionex/banana-slides':['prompt2deck','IMG'],'barun-saha/slide-deck-ai':['prompt2deck','JSON'],
 'marp-team/marp-cli':'deckmd','slidevjs/slidev':'interdeck','hakimel/reveal.js':'slideweb','quarto-dev/quarto-cli':'multi',
