@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "categories": [
   {
    "id": "fiscal",
@@ -1460,6 +1460,44 @@
     "texto": "Narração local e gratuita para vídeo. Ouça o português antes de adotar."
    },
    "url": "https://github.com/hexgrad/kokoro"
+  },
+  {
+   "stars": 101500,
+   "pushed": "2026-11-27",
+   "license": "Apache-2.0",
+   "lang": "Java",
+   "status": "pendente",
+   "added": "2026-11-28",
+   "repo": "NationalSecurityAgency/ghidra",
+   "category": "auditoria",
+   "what": "Plataforma de engenharia reversa criada pela agência de segurança dos EUA (NSA). Abre programas já compilados e mostra o que fazem, sem precisar do código-fonte.",
+   "how": "Você carrega um executável e o Ghidra desmonta e reconstrói o código em forma legível. Funciona em Windows, macOS e Linux, tem modo interativo e automatizado, e aceita scripts em Java ou Python.",
+   "value": "Auditoria de TI e de terceiros: entender o que um programa sem código-fonte realmente faz, por exemplo um utilitário que mexe em dados financeiros ou um executável suspeito que chegou por e-mail.",
+   "note": "Encaixe estreito com contabilidade: é ferramenta de segurança, não de auditoria contábil. Pede conhecimento técnico de baixo nível. O próprio README alerta para vulnerabilidades conhecidas em versões específicas, exige JDK 25 e recomenda ler os avisos de segurança. Analisar software de terceiros pode violar contrato de licença: alinhe com TI e jurídico antes. Instalar em máquina corporativa exige aprovação da TI.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Excelente ferramenta, mas fora do foco contábil. Só vale se houver demanda real de auditoria de TI, e com autorização."
+   },
+   "url": "https://github.com/NationalSecurityAgency/ghidra"
+  },
+  {
+   "stars": 22000,
+   "pushed": "2026-11-28",
+   "license": "wxWindows",
+   "lang": "Vários",
+   "status": "pendente",
+   "added": "2026-11-28",
+   "repo": "frida/frida",
+   "category": "auditoria",
+   "what": "Kit de instrumentação dinâmica: injeta scripts em programas e aplicativos em execução para observar e alterar o que eles fazem, sem precisar do código-fonte.",
+   "how": "Você anexa o Frida a um processo em Windows, macOS, Linux, Android ou iOS e roda scripts em JavaScript que interceptam chamadas de função, leem dados e mudam resultados. Instala por pip ou npm.",
+   "value": "Verificar o que um aplicativo faz com dados na prática: quais informações envia, o que grava e como valida. Pode apoiar teste de aplicativo próprio e avaliação de risco de LGPD.",
+   "note": "Muito mais perigoso que o Ghidra: altera programas em execução e é usado também para burlar proteções. Só use em aplicativo próprio ou com autorização escrita. Antivírus e ferramentas de segurança corporativas costumam bloquear. A licença (wxWindows, baseada em LGPL com exceção) não é MIT: o jurídico deve ler antes de embutir em produto. O repositório principal só hospeda binários e documentação: o núcleo fica em outros repositórios do projeto.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil para testar aplicativo próprio, mas pede autorização e cuidado. Não é ferramenta de rotina contábil."
+   },
+   "url": "https://github.com/frida/frida"
   }
  ]
 }
