@@ -298,6 +298,10 @@ function mapa(){
     ['IA aplicada','Agentes e modelos onde geram ganho real e medido, não por moda.'],
     ['Sistemas','Aplicações próprias com FastAPI, bancos SQL e interfaces web.']];
   let W,H,dpr,t=0,mx=-999,my=-999,hov=-1,vis=true,raf=0;
+  const BR=new Path2D('M50 11C42 7 32 9 29 16C20 16 13 23 15 32C8 36 7 46 12 51C7 57 9 67 16 70C15 79 23 87 32 85C36 92 45 93 50 89Z'),
+   BG=new Path2D('M29 16C33 22 40 23 45 20M15 32C22 33 27 38 26 45M26 45C30 46 34 44 37 41M12 51C20 50 28 53 32 59M16 70C24 68 31 72 33 79M41 58C44 62 47 64 50 64'),
+   CT=new Path2D('M52 20H60L66 14M52 35H64L70 29H76M52 50H82M52 65H64L70 71H76M52 80H60L66 86'),
+   NO=[[68,12],[80,29],[86,50],[80,71],[68,88]];
   const P=Array.from({length:30},(_,i)=>({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006}));
   const N=AREAS.map((a,i)=>({a:a[0],d:a[1],ang:i/AREAS.length*Math.PI*2-Math.PI/2,x:0,y:0}));
   function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);draw()}
@@ -316,14 +320,13 @@ function mapa(){
       ctx.strokeStyle=on?'rgba(27,92,240,.8)':'rgba(10,26,58,.16)';ctx.lineWidth=on?2:1.2;
       ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(n.x,n.y);ctx.stroke();
       ctx.strokeStyle='rgba(10,26,58,.08)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(n.x,n.y);ctx.lineTo(m.x,m.y);ctx.stroke();});
-    // centro: balança, símbolo de contabilidade e auditoria (equilíbrio e verificação)
-    const rc=40;ctx.save();ctx.fillStyle='#0A1A3A';ctx.beginPath();ctx.arc(cx,cy,rc+4,0,7);ctx.fill();ctx.restore();
-    {const tl=hov>=0?Math.sin(t*2)*0.06:0;ctx.save();ctx.translate(cx,cy);ctx.strokeStyle='#fff';ctx.fillStyle='#fff';ctx.lineWidth=2.6;ctx.lineCap='round';ctx.lineJoin='round';
-     ctx.beginPath();ctx.moveTo(0,-19);ctx.lineTo(0,17);ctx.moveTo(-10,17);ctx.lineTo(10,17);ctx.stroke();
-     ctx.beginPath();ctx.arc(0,-19,2.6,0,7);ctx.fill();
-     ctx.rotate(tl);ctx.beginPath();ctx.moveTo(-20,-13);ctx.lineTo(20,-13);ctx.stroke();
-     for(const sx of[-20,20]){ctx.save();ctx.translate(sx,-13);ctx.rotate(-tl);ctx.lineWidth=1.6;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(-7,11);ctx.moveTo(0,0);ctx.lineTo(7,11);ctx.stroke();
-      ctx.lineWidth=2.6;ctx.beginPath();ctx.moveTo(-9,11);ctx.quadraticCurveTo(0,20,9,11);ctx.closePath();ctx.fillStyle=sx<0?'#7FA6FF':'#fff';ctx.fill();ctx.stroke();ctx.restore()}
+    // centro: cérebro e circuito (raciocínio contábil + automação), desenho próprio
+    const rc=40;ctx.fillStyle='#0A1A3A';ctx.beginPath();ctx.arc(cx,cy,rc+4,0,7);ctx.fill();
+    {const k=.6;ctx.save();ctx.translate(cx-50*k+1,cy-50*k);ctx.scale(k,k);ctx.lineCap='round';ctx.lineJoin='round';
+     ctx.fillStyle='#fff';ctx.fill(BR);
+     ctx.strokeStyle='#0A1A3A';ctx.lineWidth=4.2;ctx.stroke(BG);
+     ctx.strokeStyle='#7FA6FF';ctx.lineWidth=4;ctx.stroke(CT);
+     NO.forEach(([x,y],n)=>{const p=hov>=0?1.2*Math.max(0,Math.sin(t*3-n*.9)):0;ctx.fillStyle=p>.6?'#fff':'#7FA6FF';ctx.beginPath();ctx.arc(x,y,5.2+p,0,7);ctx.fill()});
      ctx.restore()}
     ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.beginPath();ctx.arc(cx,cy,rc+1,0,7);ctx.stroke();
     ctx.textAlign='center';ctx.textBaseline='middle';
