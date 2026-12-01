@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-01",
  "categories": [
   {
    "id": "fiscal",
@@ -97,6 +97,13 @@
    "name": "Apresentações",
    "desc": "Montar decks em PowerPoint, em código ou com IA, e transformar em vídeo.",
    "code": "5.4",
+   "group": "Conteúdo e produtividade"
+  },
+  {
+   "id": "design",
+   "name": "Design de interface",
+   "desc": "Regras e skills para agentes de IA criarem interfaces com cara de produto, não de IA.",
+   "code": "5.5",
    "group": "Conteúdo e produtividade"
   }
  ],
@@ -1593,6 +1600,120 @@
     "texto": "Útil se houver time de testes de sistemas. Fora do centro da sua rotina contábil."
    },
    "url": "https://github.com/microsoft/AutoGenesis"
+  },
+  {
+   "stars": 2700,
+   "pushed": "2026-03-18",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-01",
+   "repo": "cyxzdev/Uncodixfy",
+   "category": "design",
+   "what": "Skill que lista os padrões visuais típicos de interface gerada por IA e manda o agente evitá-los, em favor de um visual limpo inspirado em Linear, Raycast, Stripe e GitHub.",
+   "how": "Um único arquivo SKILL.md com regras do que é \"normal\" (cantos até 10px, sombras discretas, abas com sublinhado) e uma lista de proibições. Você instala no Claude Code, Cursor ou Codex e o agente consulta ao gerar telas.",
+   "value": "Auditoria rápida de qualquer sistema interno ou portal feito com IA, deixando-o com cara de produto sério. Foi usado para auditar este próprio site.",
+   "note": "Algumas regras são opinião forte e entram em conflito com escolhas válidas, como proibir fontes do sistema e tons de azul. Aplique com critério. Último commit em março de 2026.",
+   "parecer": {
+    "tipo": "sem ressalva",
+    "texto": "O melhor custo-benefício para tirar a cara de IA de uma interface sóbria."
+   },
+   "url": "https://github.com/cyxzdev/Uncodixfy"
+  },
+  {
+   "stars": 198100,
+   "pushed": "2026-11-16",
+   "license": "Apache-2.0",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-01",
+   "repo": "anthropics/skills",
+   "category": "design",
+   "what": "Repositório oficial de skills da Anthropic, com a skill frontend-design para interfaces sem aparência genérica de IA, além de skills de documentos e outras.",
+   "how": "Cada pasta traz um SKILL.md com instruções que o Claude carrega quando a tarefa pede. A frontend-design orienta escolhas de tipografia, cor e layout e lista os padrões a evitar.",
+   "value": "Base oficial e mantida para qualquer projeto de interface com Claude, como portais internos, dashboards e protótipos.",
+   "note": "É um repositório com várias skills, não só de design. Algumas pastas têm licença própria; confira a de cada skill que for usar.",
+   "parecer": {
+    "tipo": "sem ressalva",
+    "texto": "Ponto de partida oficial. Combine com o Uncodixfy para um visual mais sóbrio."
+   },
+   "url": "https://github.com/anthropics/skills"
+  },
+  {
+   "stars": 14300,
+   "pushed": "2026-11-19",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-01",
+   "repo": "ConardLi/web-design-skill",
+   "category": "design",
+   "what": "Conjunto de skills de design web com lista de clichês proibidos, cores em oklch e um sistema de design declarado antes de construir.",
+   "how": "O agente declara cores, tipografia e espaçamentos primeiro, gera um rascunho e depois refina, seguindo as proibições. São 6 skills instaláveis em Claude Code e outros agentes.",
+   "value": "Montar telas novas com um sistema de design coerente desde o início, em vez de corrigir depois.",
+   "note": "Processo mais longo que o Uncodixfy e voltado a páginas de apresentação. Teste num projeto pequeno antes de padronizar.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para projeto novo. Para ajuste rápido, o Uncodixfy resolve melhor."
+   },
+   "url": "https://github.com/ConardLi/web-design-skill"
+  },
+  {
+   "stars": 117500,
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-01",
+   "repo": "Leonxlnx/taste-skill",
+   "category": "design",
+   "what": "Skill de design para agentes que aplica um processo estruturado e direções de design pesquisadas para evitar layouts genéricos de IA.",
+   "how": "Você instala com npx skills add e o agente segue o processo da skill: escolhe uma direção, aplica tipografia, cores e movimento, e verifica o resultado em vários tamanhos de tela.",
+   "value": "Landing page ou vitrine com visual marcante, quando o objetivo é chamar atenção.",
+   "note": "Puxa para fotos, movimento e efeitos, o oposto de um visual sóbrio e minimalista. As estrelas saltaram de cerca de 8 mil, segundo um site de terceiros, para 117 mil agora, o que pede cautela. O README traz patrocinadores de API de IA com bônus para usuários.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para página de marketing chamativa. Não combina com o visual deste portal."
+   },
+   "url": "https://github.com/Leonxlnx/taste-skill"
+  },
+  {
+   "stars": 4000,
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-01",
+   "repo": "dickwu/apple-design-skill",
+   "category": "design",
+   "what": "Skill de revisão de design baseada nas diretrizes de interface da Apple, com as regras adaptadas para web, desktop e celular.",
+   "how": "O agente revisa o código da interface contra as diretrizes (hierarquia, espaçamento, navegação, acessibilidade) e sugere correções. Funciona em Claude Code, Cursor e Codex.",
+   "value": "Revisão de usabilidade e acessibilidade de sistemas internos e portais, com um padrão reconhecido como referência.",
+   "note": "Não é skill oficial da Apple: é da comunidade, baseada nas diretrizes públicas. Mantenedor individual.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil como checklist de revisão. Não substitui teste com usuário."
+   },
+   "url": "https://github.com/dickwu/apple-design-skill"
+  },
+  {
+   "stars": 148,
+   "pushed": "2026-11-29",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-01",
+   "repo": "raintree-technology/apple-hig-skills",
+   "category": "design",
+   "what": "As diretrizes de interface da Apple divididas em 14 skills para agentes de IA, de fundamentos a componentes, navegação e acessibilidade.",
+   "how": "Cada skill cobre um tema com referências e checklists. O agente consulta a skill certa conforme a tarefa. Instala por npx skills add ou como plugin do Claude Code.",
+   "value": "Referência detalhada de navegação e hierarquia, por exemplo quando usar abas, barra lateral ou lista.",
+   "note": "Focado em apps da Apple (iOS, macOS); para site, só os fundamentos se aplicam. Apenas 148 estrelas e não é oficial da Apple.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Referência boa, mas de nicho para quem não desenvolve app Apple."
+   },
+   "url": "https://github.com/raintree-technology/apple-hig-skills"
   }
  ]
 }
