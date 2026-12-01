@@ -1184,25 +1184,6 @@
    "url": "https://github.com/singerla/pptx-automizer"
   },
   {
-   "stars": 3500,
-   "pushed": "2024-08-07",
-   "license": "MIT",
-   "lang": "Python",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "scanny/python-pptx",
-   "category": "apresentacoes",
-   "what": "Biblioteca Python para criar e editar arquivos PowerPoint (.pptx).",
-   "how": "Abre um .pptx, acessa slides, formas, tabelas e gráficos como objetos Python e salva o resultado. Funciona com um modelo existente como ponto de partida.",
-   "value": "Preencher decks a partir de Excel ou de dados do ERP, com o mesmo padrão visual toda vez. Combina com scripts de fechamento que já estejam em Python.",
-   "note": "Último commit em agosto de 2024, então está parado. Funciona e é a base de muita coisa, mas não acompanha recursos novos do PowerPoint. Não renderiza slide para conferir o visual.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Base estável e conhecida, só que sem manutenção recente."
-   },
-   "url": "https://github.com/scanny/python-pptx"
-  },
-  {
    "stars": 6100,
    "pushed": "2025-06-25",
    "license": "MIT",
@@ -1260,82 +1241,6 @@
    "url": "https://github.com/presenton/presenton"
   },
   {
-   "stars": 71300,
-   "pushed": "2026-11-20",
-   "license": "MIT",
-   "lang": "Python",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "hugohe3/ppt-master",
-   "category": "apresentacoes",
-   "what": "Fluxo para agentes de IA que transforma documentos ou temas em PowerPoint nativo e editável, com layouts, formas e gráficos.",
-   "how": "Você usa um agente de código (Claude Code, Cursor, Copilot e outros) que segue os scripts e instruções do projeto para montar o deck página a página. O arquivo sai como .pptx com elementos nativos.",
-   "value": "Gerar apresentação a partir de um relatório, com gráficos e tabelas editáveis, usando o assistente que você já tem.",
-   "note": "Estrelas muito altas para um projeto novo, então há efeito de divulgação. O README mistura patrocínios e divulgação pessoal do autor. O próprio projeto admite alto consumo de tokens. Teste com um caso real antes de confiar.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Promissor, mas valide com um deck seu antes de adotar. Custo de uso e hype pedem cautela."
-   },
-   "url": "https://github.com/hugohe3/ppt-master"
-  },
-  {
-   "stars": 5000,
-   "pushed": "2026-11-08",
-   "license": "MIT",
-   "lang": "Python",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "icip-cas/PPTAgent",
-   "category": "apresentacoes",
-   "what": "Framework de pesquisa que gera apresentações e revisa o próprio resultado, agora com habilidade para Claude Code, Codex e OpenCode.",
-   "how": "Um agente monta o deck, exporta para PowerPoint e usa um modelo com visão para revisar o visual. Roda em Linux ou macOS e depende do LibreOffice para renderizar.",
-   "value": "Revisão automática de qualidade visual do deck gerado, que é a parte que a maioria das ferramentas deixa para o usuário.",
-   "note": "Origem acadêmica, então o foco é pesquisa e não uso corporativo. A instalação é mais pesada (LibreOffice, Node e uv) e não cobre Windows nativo.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Útil como referência de revisão automática. Para uso diário, prefira ferramentas mais simples."
-   },
-   "url": "https://github.com/icip-cas/PPTAgent"
-  },
-  {
-   "stars": 15600,
-   "pushed": "2026-11-25",
-   "license": "AGPL-3.0",
-   "lang": "Python",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "Anionex/banana-slides",
-   "category": "apresentacoes",
-   "what": "Aplicativo que gera decks por IA a partir de ideia, roteiro, documento ou modelo visual, com exportação em PPTX, PDF e vídeo.",
-   "how": "A IA gera cada slide como imagem e organiza o conjunto. A exportação padrão para PPTX usa imagens; a exportação editável ainda está em fase beta e pode depender de serviço de terceiros.",
-   "value": "Montar rapidamente um deck visual de apresentação comercial ou de ideia, com narração em vídeo.",
-   "note": "Licença AGPL-3.0: se modificar e oferecer como serviço, você precisa abrir o código. Não serve para embutir em produto fechado. Slide em imagem não se edita no PowerPoint. Para uso corporativo sério, o jurídico precisa avaliar.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Bom para protótipo visual. A licença e o PPTX em imagem limitam o uso corporativo."
-   },
-   "url": "https://github.com/Anionex/banana-slides"
-  },
-  {
-   "stars": 373,
-   "pushed": "2026-10-26",
-   "license": "MIT",
-   "lang": "Python",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "barun-saha/slide-deck-ai",
-   "category": "apresentacoes",
-   "what": "Gera um deck PowerPoint a partir de um tema, com interface web simples e modelos de IA configuráveis.",
-   "how": "Você descreve o tema, o modelo de IA monta o conteúdo em formato estruturado e o programa converte para .pptx usando modelos de layout.",
-   "value": "Rascunho rápido de estrutura e conteúdo para depois refinar no PowerPoint.",
-   "note": "Projeto pequeno (373 estrelas) e de um mantenedor. Layout simples. Serve de ponto de partida, não de entrega final.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Simples e com licença livre, mas o resultado exige acabamento manual."
-   },
-   "url": "https://github.com/barun-saha/slide-deck-ai"
-  },
-  {
    "stars": 6100,
    "pushed": "2026-11-27",
    "license": "MIT",
@@ -1353,25 +1258,6 @@
     "texto": "Melhor opção para deck reprodutível com dados e código, com saída em PowerPoint."
    },
    "url": "https://github.com/quarto-dev/quarto-cli"
-  },
-  {
-   "stars": 3900,
-   "pushed": "2026-09-08",
-   "license": "MIT",
-   "lang": "TypeScript",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "marp-team/marp-cli",
-   "category": "apresentacoes",
-   "what": "Converte apresentações escritas em Markdown para HTML, PDF, imagens e PowerPoint pela linha de comando.",
-   "how": "Você escreve um arquivo de texto, separa os slides por linha e o Marp aplica um tema. O PowerPoint gerado por padrão traz páginas como imagem de fundo; há modo editável experimental.",
-   "value": "Deck simples e versionável em Git, muito rápido para montar.",
-   "note": "O PPTX padrão não é editável, só serve para apresentar. O modo editável é experimental. Exige navegador instalado para exportar. Para quem precisa entregar arquivo editável ao cliente, não resolve.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Ótimo para deck em texto e PDF. Para PowerPoint editável, não é o caminho."
-   },
-   "url": "https://github.com/marp-team/marp-cli"
   },
   {
    "stars": 48400,
@@ -1429,25 +1315,6 @@
     "texto": "Bom caminho para vídeo de apresentação por código. Teste com um caso real antes de adotar."
    },
    "url": "https://github.com/heygen-com/hyperframes"
-  },
-  {
-   "stars": 4100,
-   "pushed": "2026-07-15",
-   "license": "MIT",
-   "lang": "TypeScript",
-   "status": "pendente",
-   "added": "2026-11-27",
-   "repo": "redotvideo/revideo",
-   "category": "apresentacoes",
-   "what": "Biblioteca para criar vídeos por código em TypeScript, derivada do Motion Canvas, com renderização em servidor e API.",
-   "how": "Você descreve cenas, animações e áudio em código. O Revideo renderiza o MP4 e pode ser chamado como serviço para gerar vídeos em volume.",
-   "value": "Gerar vídeos de resultado em série a partir de dados, com licença livre. Alternativa ao Remotion sem restrição de uso comercial.",
-   "note": "Mais exigente que HTML puro: pede conhecimento de TypeScript. Último commit em julho de 2026, ritmo mais lento. Comunidade menor que a do Remotion.",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Alternativa de licença livre para vídeo por código."
-   },
-   "url": "https://github.com/redotvideo/revideo"
   },
   {
    "stars": 9800,
@@ -1549,7 +1416,7 @@
    "pushed": "2026-11-29",
    "license": "MIT",
    "lang": "Python",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2026-11-29",
    "repo": "CursorTouch/Windows-MCP",
    "category": "automacao",
@@ -1581,25 +1448,6 @@
     "texto": "Primeira escolha quando o fluxo precisa de pausa para aprovação humana e retomada. Para agente simples, o pydantic-ai basta."
    },
    "url": "https://github.com/langchain-ai/langgraph"
-  },
-  {
-   "stars": 136,
-   "pushed": "2026-10-28",
-   "license": "MIT",
-   "lang": "TypeScript e Python",
-   "status": "pendente",
-   "added": "2026-11-29",
-   "repo": "microsoft/AutoGenesis",
-   "category": "automacao",
-   "what": "Framework de testes automatizados com IA, via MCP, para aplicativos de desktop (Windows e macOS) e de celular (iOS e Android).",
-   "how": "Um assistente de IA opera o aplicativo por servidores MCP (pywinauto no Windows, Appium no celular) e gera scripts de teste. Há uma extensão do VS Code para gravar e reexecutar testes no formato BDD (Behave).",
-   "value": "Testar sistemas internos de desktop, como o ERP ou aplicativos próprios, com roteiros repetíveis. Serve de evidência de teste em validações de controle e em mudanças de sistema.",
-   "note": "É ferramenta de teste de software, não de automação de processo de negócio. Tem apenas 136 estrelas, então confirme a maturidade antes de depender. Coleta telemetria (Application Insights) com opção de desligar, conforme o aviso de privacidade do projeto. O teste em celular usa a nuvem BrowserStack, que é paga. Pede ambiente de desenvolvimento (Python, Node e VS Code).",
-   "parecer": {
-    "tipo": "com ressalva",
-    "texto": "Útil se houver time de testes de sistemas. Fora do centro da sua rotina contábil."
-   },
-   "url": "https://github.com/microsoft/AutoGenesis"
   },
   {
    "stars": 2700,
