@@ -22,7 +22,9 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .nav{display:flex;gap:6px;align-items:center;font-size:17px}
 .nav a{text-decoration:none;padding:8px 13px;border-radius:999px}
 .nav a:hover{background:var(--azul2)}
-.nav a.on{color:var(--azul);font-weight:700}
+.nav a.on{color:var(--azul);font-weight:700;box-shadow:inset 0 -2px 0 var(--azul);border-radius:0}
+[data-aba][hidden]{display:none!important}
+main{min-height:calc(100vh - 160px)}
 .nav .cta{background:var(--ink);color:#fff;margin-left:8px}
 .nav .cta:hover{background:var(--azul)}
 
@@ -167,11 +169,11 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
  .hero .wrap,.sobre .wrap{grid-template-columns:1fr}
  .mapa canvas{height:420px}
  .lin{grid-template-columns:230px minmax(0,1fr) 40px;gap:22px}
- .nav a:not(.cta):not(.on){display:none}.nav a.on{display:inline-block}
+ .topo .wrap{flex-wrap:wrap;height:auto;padding-top:10px}.nav{width:100%;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap;white-space:nowrap}
 }
 @media (max-width:700px){
  .wrap{padding:0 20px}
- .topo .wrap{height:62px}.marca{font-size:20px}.nav{font-size:15px}.nav a.on{display:none}.nav .cta{margin-left:0;padding:8px 14px}
+ .topo .wrap{height:auto;padding-bottom:4px}.marca{font-size:20px}.nav{font-size:15px}.nav .cta{margin-left:0;padding:8px 14px}
  .hero{padding-top:30px}.mapa canvas{height:480px}
  section.s{padding:56px 0}
  .ident .wrap{grid-template-columns:1fr}.ident p{border-left:0;border-top:1px solid rgba(255,255,255,.16);padding:16px 0}.ident p:first-child{border-top:0}
@@ -189,15 +191,15 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
 </head>
 <body>
 <header class="topo"><div class="wrap">
-  <a class="marca" href="#topo">Jonathan Bezerra</a>
-  <nav class="nav" aria-label="Principal">
-    <a href="#sobre">Sobre</a><a href="#trajetoria">Trajetória</a><a href="#projetos">Projetos</a><a href="#repositorios">Repositórios</a>
+  <a class="marca" href="#inicio">Jonathan Bezerra</a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#trajetoria">Trajetória</a><a href="#projetos">Projetos</a><a href="#repositorios">Repositórios</a>
     <a class="cta" href="#contato">Contato</a>
   </nav>
 </div></header>
 
 <main id="topo">
-<section class="hero"><div class="wrap">
+<section class="hero" data-aba="inicio"><div class="wrap">
   <div>
     <div class="sel"><span><b>CRC</b> Contador</span><span><b>CNAI</b> Auditor independente</span></div>
     <h1>Contabilidade e auditoria, construídas com código.</h1>
@@ -210,13 +212,13 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
   </div>
 </div></section>
 
-<div class="ident"><div class="wrap">
+<div class="ident" data-aba="inicio"><div class="wrap">
   <p>Ativo = Passivo + Patrimônio Líquido<small>A base de tudo que eu automatizo.</small></p>
   <p>Σ Razão = Balancete<small>Conciliar antes de reportar.</small></p>
   <p>Evidência → Controle → Opinião<small>A lógica que a auditoria me ensinou.</small></p>
 </div></div>
 
-<section class="s sobre" id="sobre"><div class="wrap">
+<section class="s sobre" id="sobre" data-aba="sobre"><div class="wrap">
   <div>
     <h2 class="tit">Quem sou</h2>
     <p>Sou contador e auditor, com mais de dez anos de carreira entre auditoria independente na KPMG e contabilidade corporativa no setor elétrico, onde liderei o fechamento, as demonstrações financeiras e o relacionamento com a auditoria externa. Hoje sou Gerente de Contabilidade na Vision One.</p>
@@ -235,20 +237,20 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
   </div>
 </div></section>
 
-<section class="s traj" id="trajetoria"><div class="wrap">
+<section class="s traj" id="trajetoria" data-aba="trajetoria"><div class="wrap">
   <h2 class="tit">Trajetória</h2>
   <p class="sub">Da controladoria e da auditoria independente à gerência de contabilidade, sempre com um pé na tecnologia.</p>
   <div class="tl" id="tl"></div>
   <div class="edu" id="edu"></div>
 </div></section>
 
-<section class="s" id="projetos"><div class="wrap">
+<section class="s" id="projetos" data-aba="projetos"><div class="wrap">
   <h2 class="tit">Projetos</h2>
   <p class="sub">O que eu construo. Alguns têm link público, outros aparecem só como vitrine do que fazem.</p>
   <div class="proj" id="proj"></div>
 </div></section>
 
-<section class="s cat" id="repositorios"><div class="wrap">
+<section class="s cat" id="repositorios" data-aba="repositorios"><div class="wrap">
   <div class="cab">
     <div><h2 class="tit">Repositórios que valem o tempo</h2>
     <p class="sub">Soluções públicas do GitHub para contabilidade, fiscal, auditoria e automação, com o que fazem, como funcionam, onde ajudam e as ressalvas de cada uma.</p></div>
@@ -263,7 +265,7 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
   <p class="nota"><b>Ativo</b>: último commit em até 120 dias. <b>Morno</b>: até 1 ano. <b>Parado</b>: mais de 1 ano. “Verificar licença” indica licença ausente ou copyleft. Antes de usar em ambiente corporativo, confirme licença, segurança e adequação regulatória. Os repositórios pertencem aos respectivos autores.</p>
 </div></section>
 
-<section class="s ct" id="contato"><div class="wrap">
+<section class="s ct" id="contato" data-aba="contato"><div class="wrap">
   <h2 class="tit">Vamos conversar</h2>
   <p class="sub">Contabilidade, auditoria, automação e sistemas para finanças. Me chame pelo LinkedIn ou acompanhe o código no GitHub.</p>
   <div class="cl"><a id="lk" href="https://www.linkedin.com/in/jonathanbsbezerra/" target="_blank" rel="noopener">LinkedIn ↗</a><a id="gh" href="https://github.com/jonathanbrunosb" target="_blank" rel="noopener">GitHub ↗</a></div>
@@ -294,8 +296,7 @@ function mapa(){
     ['Automação','SAP GUI Scripting, Python e rotinas que eliminam trabalho manual.'],
     ['IA aplicada','Agentes e modelos onde geram ganho real e medido, não por moda.'],
     ['Sistemas','Aplicações próprias com FastAPI, bancos SQL e interfaces web.']];
-  let W,H,dpr,t=0,mx=-999,my=-999,hov=-1,vis=true,raf=0,foto=null;
-  window.setMapaFoto=src=>{const i=new Image();i.onload=()=>{foto=i;draw()};i.src=src};
+  let W,H,dpr,t=0,mx=-999,my=-999,hov=-1,vis=true,raf=0;
   const P=Array.from({length:30},(_,i)=>({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006}));
   const N=AREAS.map((a,i)=>({a:a[0],d:a[1],ang:i/AREAS.length*Math.PI*2-Math.PI/2,x:0,y:0}));
   function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);draw()}
@@ -314,10 +315,15 @@ function mapa(){
       ctx.strokeStyle=on?'rgba(27,92,240,.8)':'rgba(10,26,58,.16)';ctx.lineWidth=on?2:1.2;
       ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(n.x,n.y);ctx.stroke();
       ctx.strokeStyle='rgba(10,26,58,.08)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(n.x,n.y);ctx.lineTo(m.x,m.y);ctx.stroke();});
-    // centro: foto
+    // centro: balança, símbolo de contabilidade e auditoria (equilíbrio e verificação)
     const rc=40;ctx.save();ctx.shadowColor='rgba(10,26,58,.28)';ctx.shadowBlur=18;ctx.shadowOffsetY=6;ctx.fillStyle='#0A1A3A';ctx.beginPath();ctx.arc(cx,cy,rc+4,0,7);ctx.fill();ctx.restore();
-    if(foto){ctx.save();ctx.beginPath();ctx.arc(cx,cy,rc,0,7);ctx.clip();ctx.drawImage(foto,150,70,340,340,cx-rc,cy-rc,rc*2,rc*2);ctx.restore()}
-    else{ctx.fillStyle='#0A1A3A';ctx.beginPath();ctx.arc(cx,cy,rc,0,7);ctx.fill();ctx.fillStyle='#fff';ctx.font='800 20px system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('JB',cx,cy+1)}
+    {const tl=hov>=0?Math.sin(t*2)*0.06:0;ctx.save();ctx.translate(cx,cy);ctx.strokeStyle='#fff';ctx.fillStyle='#fff';ctx.lineWidth=2.6;ctx.lineCap='round';ctx.lineJoin='round';
+     ctx.beginPath();ctx.moveTo(0,-19);ctx.lineTo(0,17);ctx.moveTo(-10,17);ctx.lineTo(10,17);ctx.stroke();
+     ctx.beginPath();ctx.arc(0,-19,2.6,0,7);ctx.fill();
+     ctx.rotate(tl);ctx.beginPath();ctx.moveTo(-20,-13);ctx.lineTo(20,-13);ctx.stroke();
+     for(const sx of[-20,20]){ctx.save();ctx.translate(sx,-13);ctx.rotate(-tl);ctx.lineWidth=1.6;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(-7,11);ctx.moveTo(0,0);ctx.lineTo(7,11);ctx.stroke();
+      ctx.lineWidth=2.6;ctx.beginPath();ctx.moveTo(-9,11);ctx.quadraticCurveTo(0,20,9,11);ctx.closePath();ctx.fillStyle=sx<0?'#7FA6FF':'#fff';ctx.fill();ctx.stroke();ctx.restore()}
+     ctx.restore()}
     ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.beginPath();ctx.arc(cx,cy,rc+1,0,7);ctx.stroke();
     ctx.textAlign='center';ctx.textBaseline='middle';
     // nós
@@ -354,7 +360,7 @@ function pagina(P,R){
   $('#cred').innerHTML=P.credenciais.map(c=>`<div><b>${esc(c.sigla)}</b><span>${esc(c.texto)}</span></div>`).join('');
   $('#nrep').dataset.n=R.repos.filter(r=>r.status!=='pendente').length;
   $('#lk').href=P.linkedin;$('#gh').href=P.github;
-  $('#foto').src=P.foto;setMapaFoto(P.foto);
+  $('#foto').src=P.foto;
   $('#tl').innerHTML=P.timeline.map(i=>`<div class="it"><div class="lg"><img src="${esc(i.logo)}" alt="Logo ${esc(i.empresa)}"></div>
    <div class="cd"><h3>${esc(i.empresa)}</h3><p class="tt">${esc(i.periodo)}${i.atual?'<span class="pe">Atual</span>':''}</p>
    <div class="cs">${i.cargos.map(c=>`<div class="cg"><h4>${esc(c.cargo)}</h4><p class="lc">${esc(c.periodo)}${c.local?' · '+esc(c.local):''}</p>${c.texto?`<p>${esc(c.texto)}</p>`:''}</div>`).join('')}</div>
@@ -399,9 +405,15 @@ document.addEventListener('click',e=>{const b=e.target.closest('#pil button');if
   const a=e.target.closest('.abre');if(a){const d=document.getElementById(a.getAttribute('aria-controls')),o=a.getAttribute('aria-expanded')==='true';a.setAttribute('aria-expanded',!o);d.hidden=o}});
 $('#q').addEventListener('input',()=>{lim=PAGE;lista()});$('#ord').addEventListener('change',()=>{lim=PAGE;lista()});$('#mais').addEventListener('click',()=>{lim+=PAGE;lista()});
 
-/* destaque do menu */
-{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
- ['sobre','trajetoria','projetos','repositorios'].forEach(id=>io.observe(document.getElementById(id)))}
+/* abas: uma seção por vez, endereço no # para voltar e compartilhar */
+{const ABAS=['inicio','sobre','trajetoria','projetos','repositorios','contato'];
+ const ir=(h,foco)=>{const a=ABAS.includes(h)?h:'inicio';
+  document.querySelectorAll('[data-aba]').forEach(el=>el.hidden=el.dataset.aba!==a);
+  document.querySelectorAll('.nav a').forEach(l=>{const on=l.getAttribute('href')==='#'+a;l.classList.toggle('on',on);on?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current')});
+  window.scrollTo(0,0);window.dispatchEvent(new Event('resize'));
+  if(foco){const t=document.querySelector(`[data-aba="${a}"] h1,[data-aba="${a}"] h2`);if(t){t.tabIndex=-1;t.focus({preventScroll:true})}}};
+ addEventListener('hashchange',()=>ir(location.hash.slice(1),true));
+ ir(location.hash.slice(1),false)}
 
 mapa();
 Promise.all([J('data/perfil.json'),J('data/repos.json')]).then(([P,R])=>{D=R;pagina(P,R);contadores();pilulas();lista()})
