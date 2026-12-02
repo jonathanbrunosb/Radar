@@ -144,6 +144,39 @@
  ],
  "projetos": [
   {
+   "nome": "Sistema de Arrendamentos",
+   "tipo": "Sistema contábil",
+   "status": "Em uso",
+   "texto": "Sistema que calcula e contabiliza contratos de arrendamento, já em uso em empresas no fechamento contábil.",
+   "link": null,
+   "rodape": "Em uso em empresas · uso interno",
+   "tags": [
+    "CPC 06 (R2)",
+    "IFRS 16",
+    "Fechamento",
+    "Auditoria"
+   ],
+   "visual": "lease",
+   "blocos": [
+    [
+     "Para que serve",
+     "Reconhecer aluguéis e contratos de longo prazo no balanço: direito de uso no ativo e passivo de arrendamento, com a despesa mensal correta."
+    ],
+    [
+     "Como funciona",
+     "Cadastro do contrato (prazo, pagamentos, taxa de desconto, reajustes) → cronograma a valor presente → lançamentos do mês e remensuração em aditivos e reajustes."
+    ],
+    [
+     "Norma por trás",
+     "CPC 06 (R2), equivalente ao IFRS 16, com os dados exigidos para a nota explicativa."
+    ],
+    [
+     "Ganho para a empresa",
+     "Fim das planilhas soltas, menos erro e retrabalho no fechamento e memória de cálculo rastreável para a auditoria externa."
+    ]
+   ]
+  },
+  {
    "nome": "ContaProva",
    "tipo": "Sistema contábil",
    "status": "Em construção",
@@ -192,19 +225,6 @@
     "Código aberto"
    ],
    "visual": "arena"
-  },
-  {
-   "nome": "Primo's Sports",
-   "tipo": "Negócio digital",
-   "status": "Em operação",
-   "texto": "Loja de camisas de futebol com vitrine mobile, vídeos promocionais próprios e atendimento por WhatsApp.",
-   "link": null,
-   "tags": [
-    "Varejo",
-    "Vídeo",
-    "WhatsApp"
-   ],
-   "visual": "camisa"
   }
  ],
  "foto": "assets/jonathan.jpg",
