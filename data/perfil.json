@@ -180,6 +180,20 @@
    "visual": "rede"
   },
   {
+   "nome": "Arena de Centelhas",
+   "tipo": "Jogo para navegador",
+   "status": "No ar",
+   "texto": "Jogo de arena 2D em português: solte a esfera de energia, fuja do raio e seja o último de pé. Roda no computador e no celular, sem conta, sem servidor e com bots locais. Tem desafio do dia e escada de dificuldade.",
+   "link": "https://jonathanbrunosb.github.io/arena-de-centelhas/",
+   "tags": [
+    "Phaser",
+    "TypeScript",
+    "Vite",
+    "Código aberto"
+   ],
+   "visual": "arena"
+  },
+  {
    "nome": "Primo's Sports",
    "tipo": "Negócio digital",
    "status": "Em operação",
