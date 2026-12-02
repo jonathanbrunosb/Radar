@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "categories": [
   {
    "id": "fiscal",
@@ -1562,6 +1562,82 @@
     "texto": "Referência boa, mas de nicho para quem não desenvolve app Apple."
    },
    "url": "https://github.com/raintree-technology/apple-hig-skills"
+  },
+  {
+   "stars": 0,
+   "pushed": "2026-10-24",
+   "license": "CC0-1.0",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-02",
+   "repo": "caponeygo/normas-contabeis-brasil",
+   "category": "contabil",
+   "what": "Índice navegável de 338 normas contábeis e de auditoria (CFC, CPC, IFRS, IAS, ISA e PCAOB), organizado por código, assunto, setor e lançamento.",
+   "how": "Cada norma tem um resumo do que trata e do que afeta, trechos por setor, exemplos de débito e crédito e o link para o texto oficial. Tem glossário, mudanças futuras e uma página de reforma tributária. Também traz um normas.json e instruções para agentes de IA.",
+   "value": "Ponto de partida por tema: arrendamento, intangível ou consolidação levam às normas relacionadas e a exemplos de lançamento. Serve de base de consulta para um agente de IA contábil.",
+   "note": "Projeto recente, com 0 estrelas e de um mantenedor só. Os resumos e lançamentos são interpretação do autor, não texto normativo: confira na norma oficial antes de usar em parecer ou nota explicativa. Último commit em outubro de 2026.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom índice por assunto. Use como mapa e confirme sempre no texto oficial."
+   },
+   "url": "https://github.com/caponeygo/normas-contabeis-brasil"
+  },
+  {
+   "stars": 0,
+   "pushed": "2026-10-19",
+   "license": "Sem licença",
+   "lang": "PDF",
+   "status": "pendente",
+   "added": "2026-12-02",
+   "repo": "huemerson-nunes/cpc-pronunciamentos-contabeis",
+   "category": "contabil",
+   "what": "Acervo com os arquivos oficiais (PDF e DOC) de todos os documentos do CPC: pronunciamentos até o CPC 51, ICPC, OCPC, revisões, CPC PME e CPC Liquidação.",
+   "how": "Uma pasta por documento, com o pronunciamento, o sumário, o relatório de audiência pública e as versões revisadas (R1, R2). O README informa 542 arquivos e cerca de 87 MB.",
+   "value": "Ter o acervo do CPC completo e versionado em um lugar só, por exemplo para localizar o CPC 51 e suas revisões ou alimentar uma base de consulta interna.",
+   "note": "Não tem arquivo de licença: o README trata os textos como de autoria institucional do CPC e com fins de consulta. É uma cópia, então pode ficar desatualizada em relação ao site oficial do CPC. Para citar, use sempre o portal do CPC. 0 estrelas e de um mantenedor só.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil como acervo de consulta. A fonte para citação continua sendo o portal do CPC."
+   },
+   "url": "https://github.com/huemerson-nunes/cpc-pronunciamentos-contabeis"
+  },
+  {
+   "stars": 0,
+   "pushed": "2026-12-02",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-02",
+   "repo": "BrunooMoniz/normas-cvm",
+   "category": "legislacao",
+   "what": "Todas as normas da CVM de 1977 até hoje convertidas para Markdown: resoluções, instruções, deliberações, pareceres de orientação, ofícios-circulares e outras.",
+   "how": "Scripts coletam os atos no portal da CVM e convertem para texto, com cabeçalho de situação (vigente ou revogada), quem revogou, o que alterou, temas e link para o arquivo oficial. Documentos escaneados passam por OCR e são marcados.",
+   "value": "Localizar rápido o entendimento da CVM, como um ofício-circular da área técnica sobre demonstrações financeiras, e usar o acervo como base de pesquisa para um agente de IA.",
+   "note": "O próprio projeto avisa que os textos são informativos, não substituem o Diário Oficial nem o portal da CVM e que parte veio de OCR: confira a redação original antes de citar em parecer. Não consegui confirmar o número de estrelas desta vez. Atualizado em 02/12/2026.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Excelente para pesquisa. Confirme no original antes de citar."
+   },
+   "url": "https://github.com/BrunooMoniz/normas-cvm"
+  },
+  {
+   "stars": 4,
+   "pushed": "2026-11-27",
+   "license": "MIT",
+   "lang": "Markdown",
+   "status": "pendente",
+   "added": "2026-12-02",
+   "repo": "lucasbrisolla/wikistandards",
+   "category": "contabil",
+   "what": "Wiki de normas contábeis em Markdown com catálogo de equivalências entre CPC, NBC TG e IFRS, publicada também como site.",
+   "how": "O texto normativo fica na pasta normas e o catálogo cruza os códigos. O índice lista, entre outras famílias, 53 itens CPC, 23 ICPC e 45 NBC TG.",
+   "value": "Cruzar referências: partindo do código CPC, achar a NBC TG e a norma internacional correspondentes, o que agiliza notas explicativas e papéis de trabalho.",
+   "note": "Só 4 estrelas e de um mantenedor. A licença MIT vale só para a estrutura: o próprio aviso do projeto diz que o texto normativo de terceiros não é relicenciado, então não redistribua o conteúdo. Do lado internacional, o que confirmei foi o mapa de equivalências.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para cruzar CPC, NBC TG e IFRS. Use o texto oficial para citar."
+   },
+   "url": "https://github.com/lucasbrisolla/wikistandards"
   }
  ]
 }
