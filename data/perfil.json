@@ -190,12 +190,14 @@
   },
   {
    "nome": "Vira-Bolso",
-   "tipo": "Solução digital",
-   "status": "Em construção",
-   "texto": "Descrição em preparação. O projeto ainda está sendo finalizado e este cartão será atualizado com o que ele faz.",
-   "link": null,
+   "tipo": "Finanças pessoais",
+   "status": "No ar",
+   "texto": "Plataforma de gestão financeira pessoal e familiar: reúne contas, cartões, orçamentos e metas, mostra quanto ainda é seguro gastar até o próximo salário e exporta dados para o IRPF.",
+   "link": "https://www.virabolso.com.br",
    "tags": [
-    "Em desenvolvimento"
+    "Finanças pessoais",
+    "Orçamento",
+    "IRPF"
    ],
    "visual": "moeda"
   },
