@@ -356,7 +356,7 @@ function mapa(){
     ctx.strokeStyle='#fff';ctx.lineWidth=3;ctx.beginPath();ctx.arc(cx,cy,rc+1,0,7);ctx.stroke();
     ctx.textAlign='center';ctx.textBaseline='middle';
     // nós
-    ctx.font='700 14.5px system-ui,sans-serif';
+    ctx.font='700 14.5px Inter,system-ui,sans-serif';
     N.forEach((n,i)=>{const on=hov===i,r=on?15:11;
       ctx.fillStyle='#fff';ctx.strokeStyle=on?'#1B5CF0':'#0A1A3A';ctx.lineWidth=on?3:2;ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();ctx.stroke();
       const w=ctx.measureText(n.a).width+16,lx=Math.min(W-w/2-6,Math.max(w/2+6,n.x)),ly=n.y+(n.y>cy?r+16:-r-16);
