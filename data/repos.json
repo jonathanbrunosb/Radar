@@ -1638,6 +1638,25 @@
     "texto": "Bom para cruzar CPC, NBC TG e IFRS. Use o texto oficial para citar."
    },
    "url": "https://github.com/lucasbrisolla/wikistandards"
+  },
+  {
+   "stars": 315500,
+   "pushed": "2026-11-19",
+   "license": "MIT",
+   "lang": "Vários",
+   "status": "pendente",
+   "added": "2026-12-03",
+   "repo": "affaan-m/ECC",
+   "category": "ia",
+   "url": "https://github.com/affaan-m/ECC",
+   "what": "Pacote de configuração para agentes de código como Claude Code e Codex: 72 agentes, 328 skills, 99 atalhos de comando, regras e hooks prontos para instalar como plugin.",
+   "how": "Instala como plugin (ecc@ecc) ou por script, em escopo de usuário, projeto ou local. Os hooks rodam antes e depois de cada ação do agente, para aplicar regras, guardar resumos de sessão e capturar padrões de uso. Há perfil sem hooks, só com regras, agentes e comandos.",
+   "value": "Ponto de partida para padronizar o uso de agentes de IA em times de desenvolvimento, com revisão de código, segurança e planejamento já estruturados. Serve de referência para montar a sua própria base de skills e regras.",
+   "note": "Escopo enorme para um único mantenedor: instalar tudo traz centenas de skills e hooks que você não revisou. Os hooks observam cada chamada de ferramenta e gravam sessões; em máquina corporativa isso exige revisão antes. Existe versão paga (ECC Pro) para repositórios privados. Última alteração que vi no código é de 19/11/2026.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil como referência e fonte de ideias, não como instalação completa. Se for testar, use o perfil sem hooks e só os componentes que você precisa. Leia o código dos hooks antes de usar em ambiente de trabalho."
+   }
   }
  ]
 }
