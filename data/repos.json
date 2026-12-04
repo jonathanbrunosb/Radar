@@ -1657,6 +1657,25 @@
     "tipo": "com ressalva",
     "texto": "Útil como referência e fonte de ideias, não como instalação completa. Se for testar, use o perfil sem hooks e só os componentes que você precisa. Leia o código dos hooks antes de usar em ambiente de trabalho."
    }
+  },
+  {
+   "stars": 502700,
+   "pushed": "2026-12-03",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-12-03",
+   "repo": "public-apis/public-apis",
+   "category": "dados",
+   "url": "https://github.com/public-apis/public-apis",
+   "what": "Lista mantida pela comunidade com mais de 2,5 mil APIs, organizadas em 51 categorias, como Finanças, Governo, Câmbio, Negócios e Dados abertos. Para cada API, a tabela informa o tipo de autenticação, se usa HTTPS e se aceita CORS.",
+   "how": "É um README em Markdown, alimentado por pull requests. Os scripts em Python do repositório validam o formato da tabela e testam os links a cada contribuição. O repositório não hospeda nem testa as APIs listadas.",
+   "value": "Serve como ponto de partida para achar fontes de dados para automações e integrações. Na lista há APIs brasileiras de CEP, IBGE, consulta de CNPJ pela Receita, boleto e NFS-e, além de cotações de câmbio e de criptomoedas.",
+   "note": "É um índice, não uma garantia: qualquer pessoa pode propor uma API e nenhuma é testada quanto a disponibilidade, estabilidade ou termos de uso. O topo do README é publicidade do APILayer, empresa que ajuda a manter o projeto, e várias entradas são serviços comerciais com plano gratuito limitado. Há mais de 3 mil pull requests abertos. Para uso em contabilidade, não envie CNPJ, CPF ou dados de clientes a uma API de terceiros sem avaliar LGPD e sigilo, e prefira fonte oficial quando houver.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para descobrir fontes de dados e prototipar integrações, mas não como fonte confiável. Antes de usar em processo real, confira na documentação do próprio fornecedor a disponibilidade, o limite gratuito e os termos de uso. Para dados fiscais e cadastrais, dê preferência a fontes oficiais."
+   }
   }
  ]
 }
