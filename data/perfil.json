@@ -210,6 +210,39 @@
    ]
   },
   {
+   "nome": "Transmissor de Notas do ISS",
+   "tipo": "Automação fiscal",
+   "status": "Em uso",
+   "texto": "Lê o relatório de notas de serviço do SAP, consulta o CNPJ de cada fornecedor na Receita, calcula o código do serviço e o imposto e gera o XML pronto para importar no portal da prefeitura. O processo de 3 a 5 dias passou para 2 a 4 horas.",
+   "link": null,
+   "rodape": "Em uso · uso interno",
+   "tags": [
+    "ISS",
+    "SAP",
+    "XML",
+    "Fiscal"
+   ],
+   "visual": "iss",
+   "blocos": [
+    [
+     "Para que serve",
+     "Preparar de uma só vez os dados de todas as notas de serviço para o portal da prefeitura, sem montar nota por nota."
+    ],
+    [
+     "Entrada e saída",
+     "Entra o relatório do SAP com as notas de serviço. Sai o XML completo, e o usuário só precisa importá-lo no portal."
+    ],
+    [
+     "Como funciona",
+     "Captura fornecedor e valor de cada nota, consolida tudo, busca o CNPJ no portal da Receita e integra os dados do fornecedor. Depois define o código do serviço e calcula o valor do imposto."
+    ],
+    [
+     "Ganho para a empresa",
+     "O processo levava de 3 a 5 dias e passou a levar de 2 a 4 horas."
+    ]
+   ]
+  },
+  {
    "nome": "ContaProva",
    "tipo": "Sistema contábil",
    "status": "Em construção",
