@@ -177,6 +177,39 @@
    ]
   },
   {
+   "nome": "RPA de Conciliação Bancária",
+   "tipo": "Automação contábil",
+   "status": "Em uso",
+   "texto": "RPA em Python que confronta a movimentação financeira da empresa com os extratos bancários e com o razão contábil. O processo, que levava cerca de duas semanas, hoje é feito em uma manhã.",
+   "link": null,
+   "rodape": "Em uso · uso interno",
+   "tags": [
+    "Python",
+    "RPA",
+    "Conciliação bancária",
+    "Fechamento"
+   ],
+   "visual": "conc",
+   "blocos": [
+    [
+     "Para que serve",
+     "Conciliar de forma automática os movimentos bancários, o extrato e o razão contábil, uma rotina que consumia a equipe por semanas."
+    ],
+    [
+     "Como funciona",
+     "Criado em Python como um RPA: identifica os arquivos dos extratos bancários, lê a movimentação financeira da empresa e confronta tudo com o razão contábil."
+    ],
+    [
+     "Ganho para a empresa",
+     "De cerca de duas semanas para uma manhã, um ganho que a empresa já capturou."
+    ],
+    [
+     "Potencial",
+     "Produto de alta vazão, que pode ser útil para várias empresas com a mesma rotina de conciliação."
+    ]
+   ]
+  },
+  {
    "nome": "ContaProva",
    "tipo": "Sistema contábil",
    "status": "Em construção",
