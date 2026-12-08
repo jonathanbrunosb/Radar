@@ -14,7 +14,9 @@ for i in range(0, len(repos), 6):
     for r in chunk:
         v = got.get(r['repo'].lower())
         if not v: print('não encontrado:', r['repo'], file=sys.stderr); continue
-        r['stars'], r['pushed'], r['license'] = int(v[1]), v[2], v[3]
+        r['stars'], r['pushed'] = int(v[1]), v[2]
+        # NOASSERTION/none = o GitHub não reconheceu a licença; mantém a que foi lida no repositório
+        if v[3] not in ('NOASSERTION', 'none') or not r.get('license'): r['license'] = v[3]
         if v[4] == 'true': r['note'] = 'ARQUIVADO pelo mantenedor. ' + r.get('note','')
     time.sleep(2.5)
 import datetime; d['generated'] = datetime.date.today().isoformat()

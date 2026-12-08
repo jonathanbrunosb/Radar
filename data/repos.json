@@ -1676,6 +1676,196 @@
     "tipo": "com ressalva",
     "texto": "Bom para descobrir fontes de dados e prototipar integrações, mas não como fonte confiável. Antes de usar em processo real, confira na documentação do próprio fornecedor a disponibilidade, o limite gratuito e os termos de uso. Para dados fiscais e cadastrais, dê preferência a fontes oficiais."
    }
+  },
+  {
+   "stars": 335001,
+   "pushed": "2026-12-08",
+   "license": "MIT",
+   "lang": "Shell",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "obra/superpowers",
+   "category": "ia",
+   "url": "https://github.com/obra/superpowers",
+   "what": "Metodologia de desenvolvimento para agentes de código em forma de 15 skills: brainstorming, escrita de plano, TDD, depuração sistemática, revisão de código e verificação antes de concluir.",
+   "how": "Instala como plugin no Claude Code (inclusive pelo marketplace oficial), Codex, Cursor, Gemini CLI e outros. As skills disparam sozinhas: o agente primeiro pergunta o objetivo, mostra o desenho em partes, escreve um plano e só então executa, com subagentes revisando cada tarefa.",
+   "value": "Dá disciplina a quem constrói ferramentas com IA, como automações de fechamento, conciliação ou o próprio portal: menos código feito no impulso, mais especificação e teste antes da entrega.",
+   "note": "É opinativo: força perguntas e planejamento até em tarefas pequenas, o que deixa o trabalho mais lento quando você só quer um ajuste rápido. O recurso opcional de companheiro visual carrega o logo do site do mantenedor e envia a versão em uso. Há suporte comercial oferecido por uma empresa ligada ao autor. O print citava 292 mil estrelas; hoje o GitHub mostra 335 mil.",
+   "parecer": {
+    "tipo": "sem ressalva",
+    "texto": "O melhor da lista para quem desenvolve com agentes. Vale instalar e desligar o que atrapalhar nas tarefas curtas."
+   }
+  },
+  {
+   "stars": 66124,
+   "pushed": "2026-12-08",
+   "license": "MIT",
+   "lang": "TypeScript",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "upstash/context7",
+   "category": "ia",
+   "url": "https://github.com/upstash/context7",
+   "what": "Entrega ao agente de código a documentação atualizada e por versão das bibliotecas que você usa, para evitar exemplos velhos e APIs inventadas.",
+   "how": "Funciona como servidor MCP ou como CLI (ctx7) com uma skill. O agente busca a biblioteca pelo nome e consulta a documentação sob demanda. O comando npx ctx7 setup faz login por OAuth e gera uma chave de API.",
+   "value": "Reduz erro quando você pede ao agente código com bibliotecas que mudam rápido, como pandas, Playwright, Next.js ou SDKs de IA, comum em automações e dashboards.",
+   "note": "Só o servidor MCP é aberto. A API, o motor de leitura e o rastreador são privados, e as consultas vão para os servidores da Upstash; não cole código ou dado sigiloso nas perguntas. O próprio README avisa que a documentação vem da comunidade, sem garantia de exatidão nem de segurança. Sem chave o limite de uso é menor.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil e de baixo risco se as consultas forem sobre bibliotecas públicas. Para código interno, avalie o que sai da máquina."
+   }
+  },
+  {
+   "stars": 122249,
+   "pushed": "2026-12-08",
+   "license": "Apache-2.0",
+   "lang": "TypeScript",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "thedotmack/claude-mem",
+   "category": "ia",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "what": "Memória entre sessões para agentes de código: registra o que o agente fez, resume com IA e injeta o contexto relevante na sessão seguinte.",
+   "how": "Hooks entregam cada chamada de ferramenta (o que o agente lê, edita e executa) a um serviço local. Um segundo agente transforma isso em observações guardadas em SQLite em ~/.claude-mem, com busca por palavra e semântica (Chroma). Funciona com Claude Code, Codex, Cursor e outros.",
+   "value": "Evita que o agente reaprenda o projeto a cada sessão, o que ajuda em projetos longos como um sistema financeiro em evolução.",
+   "note": "Risco alto para uso corporativo: captura tudo o que o agente vê, guarda capturas de tela por padrão e a telemetria anônima vem ligada (desliga com npx claude-mem telemetry disable). O instalador puxa para login e para um teste de 30 dias do observador pago que pede cartão; dá para pular com --provider. O README promove um token de criptomoeda (CMEM) apoiado pelo autor. Já existe memória nativa no Claude Code com CLAUDE.md.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Não use em máquina de trabalho nem com dado de cliente. Para uso pessoal, só com telemetria desligada e sem sincronização na nuvem."
+   }
+  },
+  {
+   "stars": 28608,
+   "pushed": "2026-12-02",
+   "license": "MIT + Commons Clause",
+   "lang": "JavaScript",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "eyaltoledano/claude-task-master",
+   "category": "ia",
+   "url": "https://github.com/eyaltoledano/claude-task-master",
+   "what": "Gestão de tarefas para desenvolvimento com IA: lê um documento de requisitos (PRD), quebra em tarefas com dependências e indica ao agente a próxima a fazer.",
+   "how": "Roda como servidor MCP ou CLI (task-master parse-prd, next, expand). Precisa de pelo menos uma chave de API de modelo (Anthropic, OpenAI, Gemini, Perplexity e outros) ou do Claude Code ou Codex CLI já logados.",
+   "value": "Organiza a construção de um sistema maior em etapas rastreáveis, útil para projetos como um software de gestão para PMEs.",
+   "note": "A licença é MIT com Commons Clause: proíbe vender o software ou serviço cujo valor venha dele, inclusive consultoria sobre ele. Não é código aberto no sentido estrito. Hoje o projeto é ligado à Hamster, produto comercial. Cada comando com IA consome sua chave de API. Sobrepõe o que o Superpowers e o modo de plano dos agentes já fazem.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para projetos grandes guiados por PRD. Se você já usa o Superpowers, provavelmente é redundante."
+   }
+  },
+  {
+   "stars": 43353,
+   "pushed": "2026-12-08",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "wshobson/agents",
+   "category": "ia",
+   "url": "https://github.com/wshobson/agents",
+   "what": "Catálogo de 93 plugins para agentes de código, com 199 agentes, 185 skills e 103 comandos, escritos uma vez em Markdown e adaptados para Claude Code, Codex, Cursor, Copilot e outros.",
+   "how": "Você registra o marketplace no Claude Code e instala só os plugins que quer, como python-development ou security-scanning. Geradores convertem cada componente para o formato de cada ferramenta, e o repositório valida estrutura e documentação.",
+   "value": "Fonte de agentes prontos para Python, testes, revisão de código e segurança, base de qualquer automação contábil em Python.",
+   "note": "Volume grande: instale por plugin, não tudo. As notas automáticas de qualidade são experimentais e o próprio README diz que não provam que a tarefa funciona. Existe uma camada paga (Verified) vendida por empresa do mantenedor; o catálogo gratuito continua MIT.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom catálogo para escolher a dedo. Comece pelos plugins de Python e revisão de código."
+   }
+  },
+  {
+   "stars": 34907,
+   "pushed": "2026-12-08",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "davila7/claude-code-templates",
+   "category": "ia",
+   "url": "https://github.com/davila7/claude-code-templates",
+   "what": "Catálogo com mais de 1.980 componentes para Claude Code (918 skills, além de agentes, comandos, hooks, servidores MCP e configurações), navegável no site aitmpl.com.",
+   "how": "Instala cada componente com npx claude-code-templates@latest e o tipo e nome dele. Também tem painel local de uso das sessões. O README diz que cada contribuição passa pelo validador de plugins do Claude Code e por um scanner de skills da NVIDIA.",
+   "value": "Atalho para achar um componente pronto (por exemplo, um MCP de banco de dados ou um hook de commit) sem escrever do zero.",
+   "note": "Componentes de muitos autores, com qualidade desigual; um hook ou MCP instalado sem ler pode executar comandos na sua máquina. Roda sempre a versão @latest do npm, o que muda sem aviso. O README tem patrocínio de venda de proxies.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Use como vitrine para descobrir, leia o componente antes de instalar e evite hooks de terceiros em máquina corporativa."
+   }
+  },
+  {
+   "stars": 59672,
+   "pushed": "2026-12-08",
+   "license": "CC BY-NC-ND 4.0",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "hesreallyhim/awesome-claude-code",
+   "category": "ia",
+   "url": "https://github.com/hesreallyhim/awesome-claude-code",
+   "what": "Lista curada de recursos para Claude Code: skills, orquestração de agentes, memória, linhas de status, segurança, observabilidade e mais, em cerca de 30 seções.",
+   "how": "É um README mantido pelo autor, com scripts em Python para organizar a lista. Não instala nada; aponta para outros repositórios.",
+   "value": "Mapa do ecossistema para achar ferramentas que ainda não estão no Radar.",
+   "note": "A licença é Creative Commons não comercial e sem derivações: você não pode reaproveitar a lista em forma modificada sem falar com o autor. É um índice de terceiros, sem verificação de cada item. Sobrepõe o papel do próprio Radar.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para pesquisa pontual. Não traz ferramenta nova por si; cada item precisa da sua própria avaliação."
+   }
+  },
+  {
+   "stars": 161144,
+   "pushed": "2026-12-08",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "category": "design",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "what": "Skill de design para agentes com base pesquisável de estilos visuais, 194 paletas, 74 pares de fontes, 25 tipos de gráfico e 141 diretrizes de UX, que gera um sistema de design sob medida para o tipo de produto.",
+   "how": "Instala pelo marketplace do Claude Code ou pela CLI (uipro init --ai claude). Um mecanismo de busca local (BM25) cruza o tipo de produto com estilos, cores e fontes e devolve as regras para o agente seguir. Suporta 22 stacks.",
+   "value": "Ajuda a dar cara de produto a dashboards e sistemas internos, com orientação específica para gráficos e telas de análise.",
+   "note": "Os pares de fontes vêm com importação do Google Fonts, o que vai contra a regra deste portal de não carregar fonte externa. Há versão Premium paga (marca, logo, ativos) e o README faz propaganda de outros produtos do autor. O número de estrelas subiu muito rápido para o tamanho do projeto, então trate a popularidade com cautela.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil para protótipos e dashboards. Para este portal, prefira as skills já aprovadas de visual sóbrio."
+   }
+  },
+  {
+   "stars": 35171,
+   "pushed": "2026-12-01",
+   "license": "MIT",
+   "lang": "Python",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "AgriciDaniel/claude-seo",
+   "category": "seo",
+   "url": "https://github.com/AgriciDaniel/claude-seo",
+   "what": "Plugin de SEO para Claude Code que faz auditoria completa de um site: SEO técnico, Core Web Vitals, E-E-A-T, dados estruturados, busca por IA (GEO), SEO local e e-commerce, com plano de ação ordenado por prioridade.",
+   "how": "Você roda /seo no Claude Code e até 18 agentes analisam o site em paralelo (29 subskills e 20 agentes no total). Gera relatório em Markdown, PDF, HTML ou Excel. Extensões opcionais ligam DataForSEO, Ahrefs, Firecrawl e outras APIs pagas.",
+   "value": "Auditar o próprio portal ou sites de projetos pessoais, como o Vira-Bolso, sem contratar agência nem assinar ferramenta.",
+   "note": "O documento de privacidade diz que não há telemetria, mas a auditoria faz buscas na web com termos tirados do site e baixa dados do Common Crawl. As extensões enviam domínios e URLs a terceiros pagos. Os números de resultado do README são do site do próprio autor. Consome bastante do seu plano do Claude Code por rodar muitos agentes.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Bom para auditoria pontual de site próprio. Comece sem extensões pagas."
+   }
+  },
+  {
+   "stars": 65220,
+   "pushed": "2026-12-06",
+   "license": "MIT",
+   "lang": "JavaScript",
+   "status": "pendente",
+   "added": "2026-12-08",
+   "repo": "coreyhaines31/marketingskills",
+   "category": "seo",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "what": "Coleção de 53 skills de marketing para agentes: CRO, copywriting, SEO, anúncios, analytics, precificação, e-mail frio, churn e lançamento.",
+   "how": "Instala com npx skills add, inteira ou skill por skill. Todas partem da skill product-marketing, que guarda o contexto do produto, público e posicionamento, e se referenciam entre si.",
+   "value": "Apoio para posicionar e divulgar produtos próprios, como o ContaProva e o Vira-Bolso: página de venda, preço, e-mail e SEO.",
+   "note": "Foco em SaaS e mercado americano. O autor tem agência de conversão, e o README lista parceiros pagos (ferramentas de tracking, SEO e site) que financiam o projeto. Algumas skills pedem credenciais de contas de marketing; dê acesso só de leitura.",
+   "parecer": {
+    "tipo": "com ressalva",
+    "texto": "Útil quando for vender um produto seu. Use só as skills de que precisar."
+   }
   }
  ]
 }
