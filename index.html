@@ -126,12 +126,23 @@ section.s{padding:84px 0}
 .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .busca{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--reg);border-radius:8px;padding:4px 14px}
 .busca:focus-within{border-color:var(--azul)}
-.busca input{border:0;background:none;font-size:18px;width:220px;padding:9px 0;outline:0}
+.busca input{border:0;background:none;font-size:18px;width:280px;padding:9px 0;outline:0}
 .pil{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 8px}
 .pil button{background:var(--bg);border:1px solid var(--reg);border-radius:6px;padding:8px 16px;font-size:16px;cursor:pointer}
 .pil button:hover{border-color:var(--azul)}
 .pil button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .pil .n{opacity:.6;margin-left:5px;font-size:.9em}
+.atalho{font:600 13px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--mut);border:1px solid var(--reg);border-radius:4px;padding:3px 7px;background:var(--branco)}
+.busca:focus-within .atalho{visibility:hidden}
+.fil{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0 0;font-size:15px;color:var(--mut)}
+.fil label{display:flex;align-items:center;gap:8px}
+.fil select{background:var(--bg);border:1px solid var(--reg);border-radius:6px;padding:7px 10px;font-size:15px;color:var(--ink);cursor:pointer;max-width:16em}
+.fil select:hover{border-color:var(--azul)}
+.fil select.on{border-color:var(--azul);background:var(--azul2);font-weight:600}
+.limpa{background:none;border:0;padding:6px 2px;font-size:15px;font-weight:700;color:var(--azul);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.limpa[hidden]{display:none}
+.lista mark{background:var(--marca,#FDE7C4);color:inherit;border-radius:3px;padding:0 1px}
+.pil button.z{opacity:.45}
 .barra{display:flex;justify-content:space-between;align-items:center;margin:18px 0 8px;font-size:16px;color:var(--mut);gap:14px;flex-wrap:wrap}
 .barra select{border:0;background:none;font-size:16px;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
 .lista{list-style:none;border-top:1px solid var(--reg)}
@@ -185,7 +196,8 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
  .cd{padding:20px}.cd h3{font-size:25px}.cd .pe{display:block;margin:8px 0 0;width:max-content}
  .edu{grid-template-columns:1fr}
  .lin{grid-template-columns:minmax(0,1fr) 40px;gap:14px 12px}.th{grid-column:1/-1}.tx{grid-column:1}.ir{grid-column:2;grid-row:2}
- .busca,.busca input{width:100%}
+ .busca,.busca input{width:100%}.atalho{display:none}
+ .fil label{flex:1 1 calc(50% - 14px);flex-direction:column;align-items:stretch;gap:4px;font-size:14px}.fil select{max-width:none;width:100%}
  .pil{flex-wrap:nowrap;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}.pil button{white-space:nowrap;flex:none}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.det{animation:none}.pc{transition:none}.pc:hover{transform:none}}
@@ -196,12 +208,12 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
 @media (min-width:1100px){
  .cat .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:48px;align-items:start}
  .cab{grid-column:1/-1}
- .pil{grid-column:1;grid-row:2/span 4;flex-direction:column;flex-wrap:nowrap;gap:0;margin:28px 0 0;position:sticky;top:96px;border-left:1px solid var(--reg)}
+ .pil{grid-column:1;grid-row:2/span 5;flex-direction:column;flex-wrap:nowrap;gap:0;margin:28px 0 0;position:sticky;top:96px;border-left:1px solid var(--reg)}
  .pil button{background:none;border:0;border-radius:0;text-align:left;display:flex;justify-content:space-between;gap:10px;padding:7px 14px;font-size:15.5px;color:var(--ink);margin-left:-1px;border-left:2px solid transparent}
  .pil button:hover{border-left-color:var(--mut)}
  .pil button[aria-pressed=true]{background:none;color:var(--azul);font-weight:700;border-left-color:var(--azul)}
- .barra,.lista,.mais,.nota{grid-column:2}
- .barra{margin-top:28px}
+ .fil,.barra,.lista,.mais,.nota{grid-column:2}
+ .fil{margin-top:28px}
  .lin{grid-template-columns:220px minmax(0,1fr) 40px;gap:24px}
 }
 @media (max-width:700px){
@@ -281,11 +293,18 @@ footer strong{color:#fff;font-size:18px;letter-spacing:-.02em}
     <div><h2 class="tit">Repositórios que valem o tempo</h2>
     <p class="sub">Soluções públicas do GitHub para contabilidade, fiscal, auditoria e automação, com o que fazem, como funcionam, onde ajudam e as ressalvas de cada uma.</p></div>
     <label class="busca"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-    <input id="q" type="search" placeholder="Buscar repositório" aria-label="Buscar repositório"></label>
+    <input id="q" type="search" placeholder="Nome, tema ou uso (ex.: nfe)" aria-label="Buscar repositório por nome, tema ou uso" autocomplete="off"><kbd class="atalho" title="Atalho: tecla /">/</kbd></label>
   </div>
   <div class="pil" id="pil" role="group" aria-label="Filtrar por categoria"></div>
+  <div class="fil" role="group" aria-label="Filtros">
+    <label>Linguagem <select id="lang"><option value="">Todas</option></select></label>
+    <label>Manutenção <select id="sit"><option value="">Qualquer</option><option value="ativo">Só ativos (até 120 dias)</option><option value="vivo">Ativos ou mornos (até 1 ano)</option></select></label>
+    <label>Licença <select id="lic"><option value="">Qualquer</option><option value="livre">Livre para uso corporativo</option></select></label>
+    <label>Parecer <select id="par"><option value="">Qualquer</option><option value="com">Com parecer</option><option value="sem ressalva">Sem ressalva</option></select></label>
+    <button class="limpa" id="limpa" hidden>Limpar filtros</button>
+  </div>
   <div class="barra"><span id="cnt" aria-live="polite"></span>
-    <label>Ordenar por <select id="ord"><option value="cat">Categoria</option><option value="stars">Estrelas</option><option value="recent">Atualização recente</option></select></label></div>
+    <label>Ordenar por <select id="ord"><option value="rel">Relevância</option><option value="stars">Estrelas</option><option value="recent">Atualização recente</option><option value="nome">Nome (A a Z)</option><option value="cat">Categoria</option></select></label></div>
   <ul class="lista" id="grade"></ul>
   <button class="mais" id="mais" hidden>Mostrar mais</button>
   <p class="nota"><b>Ativo</b>: último commit em até 120 dias. <b>Morno</b>: até 1 ano. <b>Parado</b>: mais de 1 ano. “Verificar licença” indica licença ausente ou copyleft. Antes de usar em ambiente corporativo, confirme licença, segurança e adequação regulatória. Os repositórios pertencem aos respectivos autores.</p>
@@ -412,44 +431,96 @@ function pagina(P,R){
 }
 
 /* ---------- catálogo ---------- */
-const PAGE=12;let D=null,flt='all',lim=PAGE;
+const PAGE=12;let D=null,lim=PAGE;
+/* estado dos filtros; espelhado no endereço (#repositorios?q=...) para compartilhar a busca */
+const F0={q:'',cat:'all',lang:'',sit:'',lic:'',par:'',ord:'rel'};let F={...F0};
+const SEL=['lang','sit','lic','par','ord'];
 function status(iso){const d=dias(iso);return d<=120?['ok','Ativo']:d<=365?['morno','Morno']:['parado','Parado']}
-function licenca(l){if(l==='none'||l==='NOASSERTION')return['Verificar licença',true];if(/GPL/.test(l))return[l+' (copyleft)',true];return[l,false]}
-const grp=id=>D.categories.find(c=>c.id===id).code.split('.')[0];
+function licenca(l){if(l==='none'||l==='NOASSERTION'||l==='Sem licença')return['Verificar licença',true];if(/GPL/.test(l))return[l+' (copyleft)',true];return[l,false]}
 const thumb=r=>THUMB(r);
 const visiveis=()=>D.repos.filter(r=>r.status!=='pendente');
-function pilulas(){const V=visiveis();
-  $('#pil').innerHTML=`<button data-c="all" aria-pressed="${flt==='all'}">Todos<span class="n">${V.length}</span></button>`+D.categories.filter(c=>V.some(r=>r.category===c.id)).map(c=>`<button data-c="${c.id}" aria-pressed="${flt===c.id}" title="${esc(c.desc)}">${esc(c.name)}<span class="n">${V.filter(r=>r.category===c.id).length}</span></button>`).join('')}
-function linha(r,i){const [sc,st]=status(r.pushed),[lt,la]=licenca(r.license),[own,nm]=r.repo.split('/'),id='d'+i;
+/* busca sem acento e sem maiúsculas: "conciliacao" acha "Conciliação" */
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const toks=q=>[...new Set(norm(q).split(/[\s,;/]+/).filter(t=>t.length>0))];
+function indexar(){const cat={};D.categories.forEach(c=>cat[c.id]=c);
+  D.repos.forEach(r=>{const [own,nm]=r.repo.split('/'),c=cat[r.category]||{};
+    r._i={nm:norm(nm.replace(/[-_.]/g,' '))+' '+norm(nm),own:norm(own),cat:norm((c.name||'')+' '+(c.group||'')),what:norm(r.what),lang:norm(r.lang),
+      value:norm(r.value),how:norm(r.how),extra:norm((r.note||'')+' '+(r.parecer?r.parecer.texto:''))}})}
+/* pontuação: todas as palavras precisam aparecer; nome e descrição pesam mais que o detalhe */
+function pontos(r,T){if(!T.length)return 1;const I=r._i;let tot=0;
+  for(const t of T){let p=0;
+    if(I.nm.split(' ').includes(t))p+=30;else if(I.nm.includes(t))p+=16;
+    if(I.lang===t)p+=10;if(I.cat.includes(t))p+=8;if(I.what.includes(t))p+=7;if(I.own.includes(t))p+=4;
+    if(I.value.includes(t))p+=3;if(I.how.includes(t))p+=2;if(I.extra.includes(t))p+=1;
+    if(!p)return 0;tot+=p}
+  return tot}
+function passa(r,ign){
+  if(ign!=='cat'&&F.cat!=='all'&&r.category!==F.cat)return false;
+  if(F.lang&&r.lang!==F.lang)return false;
+  if(F.sit){const d=dias(r.pushed);if(F.sit==='ativo'?d>120:d>365)return false}
+  if(F.lic==='livre'&&licenca(r.license)[1])return false;
+  if(F.par==='com'&&!r.parecer)return false;
+  if(F.par==='sem ressalva'&&!(r.parecer&&r.parecer.tipo==='sem ressalva'))return false;
+  return true}
+/* destaca os termos buscados no texto já escapado, respeitando acentos do original */
+function hl(t,T){t=String(t);if(!T.length)return esc(t);let n='',m=[];
+  for(let i=0;i<t.length;i++)for(const c of norm(t[i])){n+=c;m.push(i)}
+  const k=new Uint8Array(t.length);T.forEach(w=>{let p=0;while((p=n.indexOf(w,p))>-1){for(let j=p;j<p+w.length;j++)k[m[j]]=1;p+=w.length}});
+  let o='',on=0;for(let i=0;i<t.length;i++){if(k[i]!==on){o+=k[i]?'<mark>':'</mark>';on=k[i]}o+=esc(t[i])}return o+(on?'</mark>':'')}
+function pilulas(){const T=toks(F.q),V=visiveis().filter(r=>passa(r,'cat')&&pontos(r,T)>0),n=id=>V.filter(r=>r.category===id).length;
+  $('#pil').innerHTML=`<button data-c="all" aria-pressed="${F.cat==='all'}">Todos<span class="n">${V.length}</span></button>`+D.categories.filter(c=>visiveis().some(r=>r.category===c.id)).map(c=>{const k=n(c.id);return `<button data-c="${c.id}" aria-pressed="${F.cat===c.id}" title="${esc(c.desc)}"${k?'':' class="z"'}>${esc(c.name)}<span class="n">${k}</span></button>`}).join('')}
+function linguagens(){const c={};visiveis().forEach(r=>{if(r.lang&&r.lang!=='-')c[r.lang]=(c[r.lang]||0)+1});
+  $('#lang').insertAdjacentHTML('beforeend',Object.entries(c).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([l,k])=>`<option value="${esc(l)}">${esc(l)} (${k})</option>`).join(''))}
+function linha(r,i,T){const [sc,st]=status(r.pushed),[lt,la]=licenca(r.license),[own,nm]=r.repo.split('/'),id='d'+i;
   const par=r.parecer?`<span class="par">Parecer: ${esc(r.parecer.tipo)}</span>`:(r.note?'<span class="par">Com ressalva</span>':'');
   return `<li class="lin"><a class="th" href="${esc(r.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${thumb(r)}</a>
-  <div class="tx"><h3>${esc(nm)}</h3><p class="dono">${esc(own)}</p><p class="d">${esc(r.what)}</p>
+  <div class="tx"><h3>${hl(nm,T)}</h3><p class="dono">${hl(own,T)}</p><p class="d">${hl(r.what,T)}</p>
   <p class="meta"><span class="${sc}"><b>${st}</b>, commit em ${fmtD(r.pushed)}</span><span>${fmtN(r.stars)} estrelas</span><span>${esc(r.lang)}</span><span class="${la?'alerta':''}">${esc(lt)}</span>${par}</p>
   <button class="abre" aria-expanded="false" aria-controls="${id}">Como funciona e onde agrega</button>
-  <div class="det" id="${id}" hidden><p><b>Como funciona.</b> ${esc(r.how)}</p><p><b>Onde agrega.</b> ${esc(r.value)}</p>${r.note?`<p class="av"><b>Ressalva.</b> ${esc(r.note)}</p>`:''}${r.parecer?`<p><b>Parecer: ${esc(r.parecer.tipo)}.</b> ${esc(r.parecer.texto)}</p>`:''}</div></div>
+  <div class="det" id="${id}" hidden><p><b>Como funciona.</b> ${hl(r.how,T)}</p><p><b>Onde agrega.</b> ${hl(r.value,T)}</p>${r.note?`<p class="av"><b>Ressalva.</b> ${hl(r.note,T)}</p>`:''}${r.parecer?`<p><b>Parecer: ${esc(r.parecer.tipo)}.</b> ${hl(r.parecer.texto,T)}</p>`:''}</div></div>
   <a class="ir" href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="Abrir ${esc(r.repo)} no GitHub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a></li>`}
-function lista(){const q=$('#q').value.toLowerCase().trim(),s=$('#ord').value;
-  let l=visiveis().filter(r=>(flt==='all'||r.category===flt)&&(!q||[r.repo,r.what,r.how,r.value,r.lang,r.note||''].join(' ').toLowerCase().includes(q)));
-  if(s==='stars')l.sort((a,b)=>b.stars-a.stars);else if(s==='recent')l.sort((a,b)=>b.pushed.localeCompare(a.pushed));else{const o={};D.categories.forEach((c,i)=>o[c.id]=i);l.sort((a,b)=>o[a.category]-o[b.category])}
-  $('#cnt').textContent=l.length+(l.length===1?' repositório':' repositórios')+' · posição em '+fmtD(D.generated);
-  $('#grade').innerHTML=l.length?l.slice(0,lim).map(linha).join(''):'<li class="vazio">Nenhum repositório encontrado. Limpe a busca ou escolha outra categoria.</li>';
-  const m=$('#mais');m.hidden=l.length<=lim;m.textContent='Mostrar mais ('+(l.length-lim)+' restantes)'}
-document.addEventListener('click',e=>{const b=e.target.closest('#pil button');if(b){flt=b.dataset.c;lim=PAGE;pilulas();lista();return}
+const ativos=()=>F.q.trim()||F.cat!=='all'||F.lang||F.sit||F.lic||F.par;
+function endereco(){const u=new URLSearchParams();Object.keys(F0).forEach(k=>{const v=k==='q'?F.q.trim():F[k];if(v&&v!==F0[k])u.set(k,v)});
+  const h='#repositorios'+(u.toString()?'?'+u:'');if(location.hash!==h)history.replaceState(null,'',h)}
+function lerEndereco(){const i=location.hash.indexOf('?');if(!location.hash.startsWith('#repositorios')||i<0)return;const u=new URLSearchParams(location.hash.slice(i+1));
+  F={...F0};Object.keys(F0).forEach(k=>{if(u.has(k))F[k]=u.get(k)});$('#q').value=F.q;SEL.forEach(k=>{const e=$('#'+k);e.value=F[k];if(e.value!==F[k]){e.value=F0[k];F[k]=F0[k]}})}
+function lista(){const T=toks(F.q),o={};D.categories.forEach((c,i)=>o[c.id]=i);
+  let l=visiveis().filter(r=>passa(r)).map(r=>[r,pontos(r,T)]).filter(x=>x[1]>0);
+  const byCat=(a,b)=>o[a[0].category]-o[b[0].category];
+  const S={stars:(a,b)=>b[0].stars-a[0].stars,recent:(a,b)=>b[0].pushed.localeCompare(a[0].pushed),nome:(a,b)=>a[0].repo.split('/')[1].localeCompare(b[0].repo.split('/')[1],'pt-BR',{sensitivity:'base'}),cat:byCat,
+    rel:T.length?(a,b)=>b[1]-a[1]||b[0].stars-a[0].stars:byCat};
+  l.sort(S[F.ord]||byCat);
+  const tot=visiveis().length;
+  $('#cnt').textContent=(l.length===tot?tot+' repositórios':l.length+' de '+tot+' repositórios')+' · posição em '+fmtD(D.generated);
+  $('#grade').innerHTML=l.length?l.slice(0,lim).map((x,i)=>linha(x[0],i,T)).join(''):`<li class="vazio">Nenhum repositório com esses critérios.${ativos()?' <button class="limpa" data-limpa>Limpar busca e filtros</button>':''}</li>`;
+  const m=$('#mais');m.hidden=l.length<=lim;m.textContent='Mostrar mais ('+(l.length-lim)+' restantes)';
+  SEL.filter(k=>k!=='ord').forEach(k=>$('#'+k).classList.toggle('on',!!F[k]));
+  $('#limpa').hidden=!ativos();pilulas();endereco()}
+function limpar(){F={...F0,ord:F.ord};$('#q').value='';SEL.forEach(k=>$('#'+k).value=F[k]);lim=PAGE;lista()}
+document.addEventListener('click',e=>{const b=e.target.closest('#pil button');if(b){F.cat=b.dataset.c;lim=PAGE;lista();return}
+  if(e.target.closest('#limpa,[data-limpa]')){limpar();$('#q').focus();return}
   const a=e.target.closest('.abre');if(a){const d=document.getElementById(a.getAttribute('aria-controls')),o=a.getAttribute('aria-expanded')==='true';a.setAttribute('aria-expanded',!o);d.hidden=o}});
-$('#q').addEventListener('input',()=>{lim=PAGE;lista()});$('#ord').addEventListener('change',()=>{lim=PAGE;lista()});$('#mais').addEventListener('click',()=>{lim+=PAGE;lista()});
+let tq;$('#q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{F.q=e.target.value;lim=PAGE;lista()},80)});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Escape'&&e.target.value){e.preventDefault();e.target.value='';F.q='';lim=PAGE;lista()}});
+SEL.forEach(k=>$('#'+k).addEventListener('change',e=>{F[k]=e.target.value;lim=PAGE;lista()}));
+$('#mais').addEventListener('click',()=>{lim+=PAGE;lista()});
+/* atalho "/" abre o catálogo e foca a busca */
+document.addEventListener('keydown',e=>{if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey||/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName))return;
+  e.preventDefault();if(!location.hash.startsWith('#repositorios'))location.hash='repositorios';setTimeout(()=>$('#q').focus(),0)});
 
 /* abas: uma seção por vez, endereço no # para voltar e compartilhar */
 {const ABAS=['inicio','sobre','trajetoria','projetos','repositorios','contato'];
- const ir=(h,foco)=>{const a=ABAS.includes(h)?h:'inicio';
+ const ir=(h,foco)=>{h=h.split('?')[0];const a=ABAS.includes(h)?h:'inicio';
   document.querySelectorAll('[data-aba]').forEach(el=>el.hidden=el.dataset.aba!==a);
   document.querySelectorAll('.nav a').forEach(l=>{const on=l.getAttribute('href')==='#'+a;l.classList.toggle('on',on);on?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current')});
   window.scrollTo(0,0);window.dispatchEvent(new Event('resize'));
   if(foco){const t=document.querySelector(`[data-aba="${a}"] h1,[data-aba="${a}"] h2`);if(t){t.tabIndex=-1;t.focus({preventScroll:true})}}};
- addEventListener('hashchange',()=>ir(location.hash.slice(1),true));
+ addEventListener('hashchange',()=>{const h=location.hash.slice(1);ir(h,true);
+  if(D&&h.startsWith('repositorios')){if(h.includes('?')){lerEndereco();lim=PAGE;lista()}else endereco()}});
  ir(location.hash.slice(1),false)}
 
 mapa();
-Promise.all([J('data/perfil.json'),J('data/repos.json')]).then(([P,R])=>{D=R;pagina(P,R);contadores();pilulas();lista()})
+Promise.all([J('data/perfil.json'),J('data/repos.json')]).then(([P,R])=>{D=R;pagina(P,R);contadores();indexar();linguagens();lerEndereco();lista()})
 .catch(()=>{$('#grade').innerHTML='<li class="vazio">Não foi possível carregar os dados. Abra pelo GitHub Pages ou rode python3 -m http.server na pasta do projeto.</li>'});
 </script>
 </body>
