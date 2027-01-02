@@ -1879,7 +1879,7 @@
    "pushed": "2026-12-31",
    "license": "MIT",
    "lang": "Java",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1894,7 +1894,7 @@
    "pushed": "2026-12-31",
    "license": "MIT",
    "lang": "Java",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1909,7 +1909,7 @@
    "pushed": "2026-12-31",
    "license": "MIT",
    "lang": "Go",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1924,7 +1924,7 @@
    "pushed": "2026-11-17",
    "license": "MIT",
    "lang": "TypeScript",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1939,7 +1939,7 @@
    "pushed": "2026-12-31",
    "license": "NOASSERTION",
    "lang": "Python",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1954,7 +1954,7 @@
    "pushed": "2026-12-29",
    "license": "NOASSERTION",
    "lang": "JavaScript",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1969,7 +1969,7 @@
    "pushed": "2027-01-01",
    "license": "NOASSERTION",
    "lang": "Python",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1984,7 +1984,7 @@
    "pushed": "2026-12-06",
    "license": "MIT",
    "lang": "Python",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -1999,7 +1999,7 @@
    "pushed": "2026-11-20",
    "license": "MIT",
    "lang": "TypeScript",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   },
   {
@@ -2014,7 +2014,7 @@
    "pushed": "2027-01-01",
    "license": "MIT",
    "lang": "Python",
-   "status": "pendente",
+   "status": "aprovado",
    "added": "2027-01-01"
   }
  ]
